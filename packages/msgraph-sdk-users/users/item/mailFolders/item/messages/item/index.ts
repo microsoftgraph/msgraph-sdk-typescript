@@ -28,6 +28,8 @@ import { ReplyRequestBuilderRequestsMetadata, type ReplyRequestBuilder } from '.
 // @ts-ignore
 import { ReplyAllRequestBuilderRequestsMetadata, type ReplyAllRequestBuilder } from './replyAll/index.js';
 // @ts-ignore
+import { ReportMessageRequestBuilderRequestsMetadata, type ReportMessageRequestBuilder } from './reportMessage/index.js';
+// @ts-ignore
 import { SendRequestBuilderRequestsMetadata, type SendRequestBuilder } from './send/index.js';
 // @ts-ignore
 import { ContentRequestBuilderRequestsMetadata, type ContentRequestBuilder } from './value/index.js';
@@ -86,6 +88,10 @@ export interface MessageItemRequestBuilder extends BaseRequestBuilder<MessageIte
      * Provides operations to call the replyAll method.
      */
     get replyAll(): ReplyAllRequestBuilder;
+    /**
+     * Provides operations to call the reportMessage method.
+     */
+    get reportMessage(): ReportMessageRequestBuilder;
     /**
      * Provides operations to call the send method.
      */
@@ -196,6 +202,9 @@ export const MessageItemRequestBuilderNavigationMetadata: Record<Exclude<keyof M
     },
     replyAll: {
         requestsMetadata: ReplyAllRequestBuilderRequestsMetadata,
+    },
+    reportMessage: {
+        requestsMetadata: ReportMessageRequestBuilderRequestsMetadata,
     },
     send: {
         requestsMetadata: SendRequestBuilderRequestsMetadata,

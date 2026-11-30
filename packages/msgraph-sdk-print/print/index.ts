@@ -12,6 +12,8 @@ import { OperationsRequestBuilderNavigationMetadata, OperationsRequestBuilderReq
 // @ts-ignore
 import { PrintersRequestBuilderNavigationMetadata, PrintersRequestBuilderRequestsMetadata, type PrintersRequestBuilder } from './printers/index.js';
 // @ts-ignore
+import { PullPrintPrintersRequestBuilderNavigationMetadata, PullPrintPrintersRequestBuilderRequestsMetadata, type PullPrintPrintersRequestBuilder } from './pullPrintPrinters/index.js';
+// @ts-ignore
 import { ServicesRequestBuilderNavigationMetadata, ServicesRequestBuilderRequestsMetadata, type ServicesRequestBuilder } from './services/index.js';
 // @ts-ignore
 import { SharesRequestBuilderNavigationMetadata, SharesRequestBuilderRequestsMetadata, type SharesRequestBuilder } from './shares/index.js';
@@ -36,6 +38,10 @@ export interface PrintRequestBuilder extends BaseRequestBuilder<PrintRequestBuil
      * Provides operations to manage the printers property of the microsoft.graph.print entity.
      */
     get printers(): PrintersRequestBuilder;
+    /**
+     * Provides operations to manage the pullPrintPrinters property of the microsoft.graph.print entity.
+     */
+    get pullPrintPrinters(): PullPrintPrintersRequestBuilder;
     /**
      * Provides operations to manage the services property of the microsoft.graph.print entity.
      */
@@ -116,6 +122,10 @@ export const PrintRequestBuilderNavigationMetadata: Record<Exclude<keyof PrintRe
     printers: {
         requestsMetadata: PrintersRequestBuilderRequestsMetadata,
         navigationMetadata: PrintersRequestBuilderNavigationMetadata,
+    },
+    pullPrintPrinters: {
+        requestsMetadata: PullPrintPrintersRequestBuilderRequestsMetadata,
+        navigationMetadata: PullPrintPrintersRequestBuilderNavigationMetadata,
     },
     services: {
         requestsMetadata: ServicesRequestBuilderRequestsMetadata,

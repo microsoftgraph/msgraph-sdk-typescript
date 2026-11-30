@@ -10,6 +10,8 @@ import { ConnectorsRequestBuilderNavigationMetadata, ConnectorsRequestBuilderReq
 // @ts-ignore
 import { JobsRequestBuilderNavigationMetadata, JobsRequestBuilderRequestsMetadata, type JobsRequestBuilder } from './jobs/index.js';
 // @ts-ignore
+import { PullPrintPrintersRequestBuilderNavigationMetadata, PullPrintPrintersRequestBuilderRequestsMetadata, type PullPrintPrintersRequestBuilder } from './pullPrintPrinters/index.js';
+// @ts-ignore
 import { RestoreFactoryDefaultsRequestBuilderRequestsMetadata, type RestoreFactoryDefaultsRequestBuilder } from './restoreFactoryDefaults/index.js';
 // @ts-ignore
 import { SharesRequestBuilderNavigationMetadata, SharesRequestBuilderRequestsMetadata, type SharesRequestBuilder } from './shares/index.js';
@@ -30,6 +32,10 @@ export interface PrinterItemRequestBuilder extends BaseRequestBuilder<PrinterIte
      * Provides operations to manage the jobs property of the microsoft.graph.printerBase entity.
      */
     get jobs(): JobsRequestBuilder;
+    /**
+     * Provides operations to manage the pullPrintPrinters property of the microsoft.graph.printer entity.
+     */
+    get pullPrintPrinters(): PullPrintPrintersRequestBuilder;
     /**
      * Provides operations to call the restoreFactoryDefaults method.
      */
@@ -121,6 +127,10 @@ export const PrinterItemRequestBuilderNavigationMetadata: Record<Exclude<keyof P
     jobs: {
         requestsMetadata: JobsRequestBuilderRequestsMetadata,
         navigationMetadata: JobsRequestBuilderNavigationMetadata,
+    },
+    pullPrintPrinters: {
+        requestsMetadata: PullPrintPrintersRequestBuilderRequestsMetadata,
+        navigationMetadata: PullPrintPrintersRequestBuilderNavigationMetadata,
     },
     restoreFactoryDefaults: {
         requestsMetadata: RestoreFactoryDefaultsRequestBuilderRequestsMetadata,

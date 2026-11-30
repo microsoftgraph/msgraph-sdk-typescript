@@ -35,7 +35,7 @@ export interface ComputeRightsAndInheritancePostRequestBody extends AdditionalDa
  */
 export interface ComputeRightsAndInheritanceRequestBuilder extends BaseRequestBuilder<ComputeRightsAndInheritanceRequestBuilder> {
     /**
-     * Computes the rights and inheritance for sensitivity labels based on the input content and labels.
+     * Computes the rights and inheritance for sensitivity labels based on the input content and labels. Before calling this API, ensure that your organization meets the following requirements:
      * @param body The request body
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @returns {Promise<ComputeRightsAndInheritanceResult>}
@@ -44,7 +44,7 @@ export interface ComputeRightsAndInheritanceRequestBuilder extends BaseRequestBu
      */
      post(body: ComputeRightsAndInheritancePostRequestBody, requestConfiguration?: RequestConfiguration<object> | undefined) : Promise<ComputeRightsAndInheritanceResult | undefined>;
     /**
-     * Computes the rights and inheritance for sensitivity labels based on the input content and labels.
+     * Computes the rights and inheritance for sensitivity labels based on the input content and labels. Before calling this API, ensure that your organization meets the following requirements:
      * @param body The request body
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @returns {RequestInformation}

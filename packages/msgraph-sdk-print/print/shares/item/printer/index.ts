@@ -13,21 +13,21 @@ import { type BaseRequestBuilder, type Parsable, type ParsableFactory, type Requ
  */
 export interface PrinterRequestBuilder extends BaseRequestBuilder<PrinterRequestBuilder> {
     /**
-     * The printer that this printer share is related to.
+     * The printer associated with this printer share.
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @returns {Promise<Printer>}
      * @throws {ODataError} error when the service returns a 4XX or 5XX status code
      */
      get(requestConfiguration?: RequestConfiguration<PrinterRequestBuilderGetQueryParameters> | undefined) : Promise<Printer | undefined>;
     /**
-     * The printer that this printer share is related to.
+     * The printer associated with this printer share.
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @returns {RequestInformation}
      */
      toGetRequestInformation(requestConfiguration?: RequestConfiguration<PrinterRequestBuilderGetQueryParameters> | undefined) : RequestInformation;
 }
 /**
- * The printer that this printer share is related to.
+ * The printer associated with this printer share.
  */
 export interface PrinterRequestBuilderGetQueryParameters {
     /**
