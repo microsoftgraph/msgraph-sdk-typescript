@@ -14,6 +14,8 @@ import { JobsRequestBuilderNavigationMetadata, JobsRequestBuilderRequestsMetadat
 // @ts-ignore
 import { PrinterRequestBuilderRequestsMetadata, type PrinterRequestBuilder } from './printer/index.js';
 // @ts-ignore
+import { PullPrintPrinterRequestBuilderRequestsMetadata, type PullPrintPrinterRequestBuilder } from './pullPrintPrinter/index.js';
+// @ts-ignore
 import { type BaseRequestBuilder, type KeysToExcludeForNavigationMetadata, type NavigationMetadata, type Parsable, type ParsableFactory, type RequestConfiguration, type RequestInformation, type RequestsMetadata } from '@microsoft/kiota-abstractions';
 
 /**
@@ -36,6 +38,10 @@ export interface PrinterShareItemRequestBuilder extends BaseRequestBuilder<Print
      * Provides operations to manage the printer property of the microsoft.graph.printerShare entity.
      */
     get printer(): PrinterRequestBuilder;
+    /**
+     * Provides operations to manage the pullPrintPrinter property of the microsoft.graph.printerShare entity.
+     */
+    get pullPrintPrinter(): PullPrintPrinterRequestBuilder;
     /**
      * Delete a printer share (unshare the associated printer). This action can't be undone. If the printer is shared again in the future, any Windows users who had previously installed the printer needs to discover and reinstall it.
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
@@ -122,6 +128,9 @@ export const PrinterShareItemRequestBuilderNavigationMetadata: Record<Exclude<ke
     },
     printer: {
         requestsMetadata: PrinterRequestBuilderRequestsMetadata,
+    },
+    pullPrintPrinter: {
+        requestsMetadata: PullPrintPrinterRequestBuilderRequestsMetadata,
     },
 };
 /**

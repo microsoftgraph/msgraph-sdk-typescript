@@ -13,7 +13,7 @@ import { type BaseRequestBuilder, type Parsable, type ParsableFactory, type Requ
  */
 export interface RightsRequestBuilder extends BaseRequestBuilder<RightsRequestBuilder> {
     /**
-     * Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions.
+     * Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions. Before calling this API, ensure that your organization meets the following requirements:
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @returns {Promise<UsageRightsIncluded>}
      * @throws {ODataError} error when the service returns a 4XX or 5XX status code
@@ -21,14 +21,14 @@ export interface RightsRequestBuilder extends BaseRequestBuilder<RightsRequestBu
      */
      get(requestConfiguration?: RequestConfiguration<RightsRequestBuilderGetQueryParameters> | undefined) : Promise<UsageRightsIncluded | undefined>;
     /**
-     * Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions.
+     * Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions. Before calling this API, ensure that your organization meets the following requirements:
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @returns {RequestInformation}
      */
      toGetRequestInformation(requestConfiguration?: RequestConfiguration<RightsRequestBuilderGetQueryParameters> | undefined) : RequestInformation;
 }
 /**
- * Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions.
+ * Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions. Before calling this API, ensure that your organization meets the following requirements:
  */
 export interface RightsRequestBuilderGetQueryParameters {
     /**
