@@ -10,7 +10,7 @@ import { createRecoveryFromDiscriminatorValue, deserializeIntoRecovery, deserial
 // @ts-ignore
 import { deserializeIntoConnectionOperation, deserializeIntoConnectionOperationCollectionResponse, deserializeIntoExternalActivity, deserializeIntoExternalActivityCollectionResponse, deserializeIntoExternalActivityResult, deserializeIntoExternalConnection, deserializeIntoExternalConnectionCollectionResponse, deserializeIntoExternalGroup, deserializeIntoExternalGroupCollectionResponse, deserializeIntoExternalItem, deserializeIntoExternalItemCollectionResponse, deserializeIntoIdentity as I137354aa1f844bbb5aa5ffd805e739993f9683605f407d143ca49924697fa7af, deserializeIntoIdentityCollectionResponse, deserializeIntoSchema, serializeConnectionOperation, serializeConnectionOperationCollectionResponse, serializeExternalActivity, serializeExternalActivityCollectionResponse, serializeExternalActivityResult, serializeExternalConnection, serializeExternalConnectionCollectionResponse, serializeExternalGroup, serializeExternalGroupCollectionResponse, serializeExternalItem, serializeExternalItemCollectionResponse, serializeIdentity as I178254c80164e8fb331c0f13cad495cf2b0e29315eef8e9581b000c7356716dd, serializeIdentityCollectionResponse, serializeSchema, type ConnectionOperation, type ExternalActivity, type ExternalActivityResult, type ExternalConnection, type ExternalGroup, type ExternalItem, type Identity as Ifb2761dda3c239db3019af8eaafe2cf1b9ad52c637ab4e40cb4ccf5f1a0b74e3, type Schema } from './externalConnectors/index.js';
 // @ts-ignore
-import { createLifecycleWorkflowsContainerFromDiscriminatorValue, createWorkflowFromDiscriminatorValue, deserializeIntoCustomTaskExtension, deserializeIntoCustomTaskExtensionCallbackConfiguration, deserializeIntoCustomTaskExtensionCallbackData, deserializeIntoCustomTaskExtensionCalloutData, deserializeIntoCustomTaskExtensionCollectionResponse, deserializeIntoCustomTaskExtensionResponseData, deserializeIntoGroupBasedSubjectSet, deserializeIntoInsights, deserializeIntoLifecycleManagementSettings, deserializeIntoLifecycleWorkflowsContainer, deserializeIntoRuleBasedSubjectSet, deserializeIntoRun, deserializeIntoRunCollectionResponse, deserializeIntoSubjectProcessingResult, deserializeIntoSubjectProcessingResultCollectionResponse, deserializeIntoTask, deserializeIntoTaskCollectionResponse, deserializeIntoTaskDefinition, deserializeIntoTaskDefinitionCollectionResponse, deserializeIntoTaskProcessingResult, deserializeIntoTaskProcessingResultCollectionResponse, deserializeIntoTaskReport, deserializeIntoTaskReportCollectionResponse, deserializeIntoUserProcessingResult, deserializeIntoUserProcessingResultCollectionResponse, deserializeIntoWorkflowCollectionResponse, deserializeIntoWorkflowTemplate, deserializeIntoWorkflowTemplateCollectionResponse, deserializeIntoWorkflowVersionCollectionResponse, serializeCustomTaskExtension, serializeCustomTaskExtensionCallbackConfiguration, serializeCustomTaskExtensionCallbackData, serializeCustomTaskExtensionCalloutData, serializeCustomTaskExtensionCollectionResponse, serializeCustomTaskExtensionResponseData, serializeGroupBasedSubjectSet, serializeInsights, serializeLifecycleManagementSettings, serializeLifecycleWorkflowsContainer, serializeRuleBasedSubjectSet, serializeRun, serializeRunCollectionResponse, serializeSubjectProcessingResult, serializeSubjectProcessingResultCollectionResponse, serializeTask, serializeTaskCollectionResponse, serializeTaskDefinition, serializeTaskDefinitionCollectionResponse, serializeTaskProcessingResult, serializeTaskProcessingResultCollectionResponse, serializeTaskReport, serializeTaskReportCollectionResponse, serializeUserProcessingResult, serializeUserProcessingResultCollectionResponse, serializeWorkflow, serializeWorkflowCollectionResponse, serializeWorkflowTemplate, serializeWorkflowTemplateCollectionResponse, serializeWorkflowVersionCollectionResponse, type CustomTaskExtension, type CustomTaskExtensionCallbackConfiguration, type CustomTaskExtensionCallbackData, type CustomTaskExtensionCalloutData, type CustomTaskExtensionResponseData, type GroupBasedSubjectSet, type Insights, type LifecycleManagementSettings, type LifecycleWorkflowsContainer, type RuleBasedSubjectSet, type Run, type SubjectProcessingResult, type Task, type TaskDefinition, type TaskProcessingResult, type TaskReport, type UserProcessingResult, type Workflow, type WorkflowTemplate } from './identityGovernance/index.js';
+import { createIdentityLifecycleFromDiscriminatorValue, createLifecyclePolicyFromDiscriminatorValue, createLifecycleWorkflowsContainerFromDiscriminatorValue, createUserIdentityLifecycleFromDiscriminatorValue, createWorkflowFromDiscriminatorValue, deserializeIntoAccessPackageAssignmentRequiredRule, deserializeIntoAgentIdentityLifecycle, deserializeIntoAgentIdentityLifecyclePolicy, deserializeIntoAllExcludingAgentBuilderPlatformsSubjectSet, deserializeIntoAllExcludingGroupsSubjectSet, deserializeIntoAllExcludingSpecificObjectsSubjectSet, deserializeIntoAttestationComplianceIssue, deserializeIntoComplianceIssue, deserializeIntoComplianceIssueCollectionResponse, deserializeIntoCustomTaskExtension, deserializeIntoCustomTaskExtensionCallbackConfiguration, deserializeIntoCustomTaskExtensionCallbackData, deserializeIntoCustomTaskExtensionCalloutData, deserializeIntoCustomTaskExtensionCollectionResponse, deserializeIntoCustomTaskExtensionResponseData, deserializeIntoGroupBasedSubjectSet, deserializeIntoGuestLifecyclePolicy, deserializeIntoIdentityLifecycle, deserializeIntoInactivityRule, deserializeIntoInsights, deserializeIntoInvitationRedemptionRule, deserializeIntoLifecycleManagementSettings, deserializeIntoLifecyclePolicy, deserializeIntoLifecyclePolicyCollectionResponse, deserializeIntoLifecyclePolicyPriorityConfiguration, deserializeIntoLifecyclePolicyPriorityConfigurationCollectionResponse, deserializeIntoLifecyclePolicyReport, deserializeIntoLifecyclePolicyRule, deserializeIntoLifecyclePolicyRuleCollectionResponse, deserializeIntoLifecyclePolicySubjectReport, deserializeIntoLifecyclePolicySubjectReportCollectionResponse, deserializeIntoLifecycleWorkflowsContainer, deserializeIntoPeriodicAttestationRule, deserializeIntoRuleBasedSubjectSet, deserializeIntoRun, deserializeIntoRunCollectionResponse, deserializeIntoSelectedAgentBuilderPlatformsSubjectSet, deserializeIntoSelectedObjectsSubjectSet, deserializeIntoSponsorPresenceRule, deserializeIntoSubjectProcessingResult, deserializeIntoSubjectProcessingResultCollectionResponse, deserializeIntoTask, deserializeIntoTaskCollectionResponse, deserializeIntoTaskDefinition, deserializeIntoTaskDefinitionCollectionResponse, deserializeIntoTaskProcessingResult, deserializeIntoTaskProcessingResultCollectionResponse, deserializeIntoTaskReport, deserializeIntoTaskReportCollectionResponse, deserializeIntoUserIdentityLifecycle, deserializeIntoUserProcessingResult, deserializeIntoUserProcessingResultCollectionResponse, deserializeIntoWorkflowCollectionResponse, deserializeIntoWorkflowTemplate, deserializeIntoWorkflowTemplateCollectionResponse, deserializeIntoWorkflowVersionCollectionResponse, serializeAccessPackageAssignmentRequiredRule, serializeAgentIdentityLifecycle, serializeAgentIdentityLifecyclePolicy, serializeAllExcludingAgentBuilderPlatformsSubjectSet, serializeAllExcludingGroupsSubjectSet, serializeAllExcludingSpecificObjectsSubjectSet, serializeAttestationComplianceIssue, serializeComplianceIssue, serializeComplianceIssueCollectionResponse, serializeCustomTaskExtension, serializeCustomTaskExtensionCallbackConfiguration, serializeCustomTaskExtensionCallbackData, serializeCustomTaskExtensionCalloutData, serializeCustomTaskExtensionCollectionResponse, serializeCustomTaskExtensionResponseData, serializeGroupBasedSubjectSet, serializeGuestLifecyclePolicy, serializeIdentityLifecycle, serializeInactivityRule, serializeInsights, serializeInvitationRedemptionRule, serializeLifecycleManagementSettings, serializeLifecyclePolicy, serializeLifecyclePolicyCollectionResponse, serializeLifecyclePolicyPriorityConfiguration, serializeLifecyclePolicyPriorityConfigurationCollectionResponse, serializeLifecyclePolicyReport, serializeLifecyclePolicyRule, serializeLifecyclePolicyRuleCollectionResponse, serializeLifecyclePolicySubjectReport, serializeLifecyclePolicySubjectReportCollectionResponse, serializeLifecycleWorkflowsContainer, serializePeriodicAttestationRule, serializeRuleBasedSubjectSet, serializeRun, serializeRunCollectionResponse, serializeSelectedAgentBuilderPlatformsSubjectSet, serializeSelectedObjectsSubjectSet, serializeSponsorPresenceRule, serializeSubjectProcessingResult, serializeSubjectProcessingResultCollectionResponse, serializeTask, serializeTaskCollectionResponse, serializeTaskDefinition, serializeTaskDefinitionCollectionResponse, serializeTaskProcessingResult, serializeTaskProcessingResultCollectionResponse, serializeTaskReport, serializeTaskReportCollectionResponse, serializeUserIdentityLifecycle, serializeUserProcessingResult, serializeUserProcessingResultCollectionResponse, serializeWorkflow, serializeWorkflowCollectionResponse, serializeWorkflowTemplate, serializeWorkflowTemplateCollectionResponse, serializeWorkflowVersionCollectionResponse, type AccessPackageAssignmentRequiredRule, type AgentIdentityLifecycle, type AgentIdentityLifecyclePolicy, type AllExcludingAgentBuilderPlatformsSubjectSet, type AllExcludingGroupsSubjectSet, type AllExcludingSpecificObjectsSubjectSet, type AttestationComplianceIssue, type ComplianceIssue, type CustomTaskExtension, type CustomTaskExtensionCallbackConfiguration, type CustomTaskExtensionCallbackData, type CustomTaskExtensionCalloutData, type CustomTaskExtensionResponseData, type GroupBasedSubjectSet, type GuestLifecyclePolicy, type IdentityLifecycle, type InactivityRule, type Insights, type InvitationRedemptionRule, type LifecycleManagementSettings, type LifecyclePolicy, type LifecyclePolicyPriorityConfiguration, type LifecyclePolicyReport, type LifecyclePolicyRule, type LifecyclePolicySubjectReport, type LifecycleWorkflowsContainer, type PeriodicAttestationRule, type RuleBasedSubjectSet, type Run, type SelectedAgentBuilderPlatformsSubjectSet, type SelectedObjectsSubjectSet, type SponsorPresenceRule, type SubjectProcessingResult, type Task, type TaskDefinition, type TaskProcessingResult, type TaskReport, type UserIdentityLifecycle, type UserProcessingResult, type Workflow, type WorkflowTemplate } from './identityGovernance/index.js';
 // @ts-ignore
 import { createBillingFromDiscriminatorValue, deserializeIntoAzureAggregatedUsage, deserializeIntoAzureUsage, deserializeIntoBilledAggregatedUsage, deserializeIntoBilledReconciliation, deserializeIntoBilledUsage, deserializeIntoBilling, deserializeIntoBillingReconciliation, deserializeIntoExportSuccessOperation, deserializeIntoFailedOperation, deserializeIntoManifest, deserializeIntoManifestCollectionResponse, deserializeIntoOperationCollectionResponse, deserializeIntoRunningOperation, deserializeIntoUnbilledReconciliation, deserializeIntoUnbilledUsage, serializeAzureAggregatedUsage, serializeAzureUsage, serializeBilledAggregatedUsage, serializeBilledReconciliation, serializeBilledUsage, serializeBilling, serializeBillingReconciliation, serializeExportSuccessOperation, serializeFailedOperation, serializeManifest, serializeManifestCollectionResponse, serializeOperationCollectionResponse, serializeRunningOperation, serializeUnbilledReconciliation, serializeUnbilledUsage, type AzureAggregatedUsage, type AzureUsage, type BilledAggregatedUsage, type BilledReconciliation, type BilledUsage, type Billing, type BillingReconciliation, type ExportSuccessOperation, type FailedOperation, type Manifest, type RunningOperation, type UnbilledReconciliation, type UnbilledUsage } from './partners/billing/index.js';
 // @ts-ignore
@@ -2191,6 +2191,22 @@ export interface AgentIdentity extends Parsable, ServicePrincipal {
      */
     createdDateTime?: Date | null;
     /**
+     * The lifecyclePolicyComplianceState property
+     */
+    lifecyclePolicyComplianceState?: LifecyclePolicyComplianceState | null;
+    /**
+     * The lifecyclePolicyComplianceStateLastModifiedDateTime property
+     */
+    lifecyclePolicyComplianceStateLastModifiedDateTime?: Date | null;
+    /**
+     * The lifecyclePolicyComplianceStateReason property
+     */
+    lifecyclePolicyComplianceStateReason?: string | null;
+    /**
+     * The lifecyclePolicyNonComplianceDisablementDateTime property
+     */
+    lifecyclePolicyNonComplianceDisablementDateTime?: Date | null;
+    /**
      * The collection of application IDs designated as managers of this agent identity's backing agentIdentityBlueprint. Read-only; the value is server-managed and reflects the managerApplications of the backing agentIdentityBlueprint. To change the managers, an owner or administrator must update the managerApplications property on the backing agentIdentityBlueprint in the tenant where it's registered. For multitenant agent identity blueprints, admins in a tenant where the blueprint is only consumed can't make this change — they must ask an owner or administrator in the blueprint's home tenant. Not nullable. Returned only on $select.
      */
     managerApplications?: Guid[] | null;
@@ -2210,6 +2226,22 @@ export interface AgentIdentityBlueprint extends Application, Parsable {
     sponsors?: DirectoryObject[] | null;
 }
 export interface AgentIdentityBlueprintPrincipal extends Parsable, ServicePrincipal {
+    /**
+     * The lifecyclePolicyComplianceState property
+     */
+    lifecyclePolicyComplianceState?: LifecyclePolicyComplianceState | null;
+    /**
+     * The lifecyclePolicyComplianceStateLastModifiedDateTime property
+     */
+    lifecyclePolicyComplianceStateLastModifiedDateTime?: Date | null;
+    /**
+     * The lifecyclePolicyComplianceStateReason property
+     */
+    lifecyclePolicyComplianceStateReason?: string | null;
+    /**
+     * The lifecyclePolicyNonComplianceDisablementDateTime property
+     */
+    lifecyclePolicyNonComplianceDisablementDateTime?: Date | null;
     /**
      * The collection of application IDs designated as managers of this agent identity blueprint principal's backing agentIdentityBlueprint. Read-only; the value is server-managed and reflects the managerApplications of the backing agentIdentityBlueprint. To change the managers, an owner or administrator must update the managerApplications property on the backing agentIdentityBlueprint in the tenant where it's registered. For multitenant agent identity blueprints, admins in a tenant where the blueprint is only consumed can't make this change — they must ask an owner or administrator in the blueprint's home tenant. Not nullable. Returned only on $select.
      */
@@ -6767,11 +6799,25 @@ export interface AuthenticationFlowsPolicy extends Entity, Parsable {
      */
     selfServiceSignUp?: SelfServiceSignUpAuthenticationFlowConfiguration | null;
 }
+export interface AuthenticationInfo extends AdditionalDataHolder, BackedModel, Parsable {
+    /**
+     * Stores model information.
+     */
+    backingStoreEnabled?: boolean | null;
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+}
 export interface AuthenticationMethod extends Entity, Parsable {
     /**
      * Represents the date and time when an entity was created. Read-only.
      */
     createdDateTime?: Date | null;
+    /**
+     * The date and time of the authentication method's latest successful use, when usage data is available. Read-only. Nullable. The timestamp uses ISO 8601 format and is always in UTC. For example, 2026-10-28T15:30:00Z.
+     */
+    lastUsedDateTime?: Date | null;
 }
 export interface AuthenticationMethodCollectionResponse extends BaseCollectionPaginationCountResponse, Parsable {
     /**
@@ -10939,6 +10985,20 @@ export interface ClientCertificateAuthentication extends ApiAuthenticationConfig
      */
     certificateList?: Pkcs12CertificateInformation[] | null;
 }
+export interface ClientCredentialAuthenticationInfo extends AuthenticationInfo, Parsable {
+    /**
+     * The URL endpoint used to obtain access tokens for authentication with the external system. Nullable.
+     */
+    accessTokenUrl?: string | null;
+    /**
+     * The client identifier used for authentication with the external system. Nullable.
+     */
+    clientId?: string | null;
+    /**
+     * The name of the secret in Azure Key Vault that contains the client secret. Nullable.
+     */
+    secretName?: string | null;
+}
 export type ClonableTeamParts = (typeof ClonableTeamPartsObject)[keyof typeof ClonableTeamPartsObject];
 export interface CloudAppSecuritySessionControl extends ConditionalAccessSessionControl, Parsable {
     /**
@@ -13999,6 +14059,10 @@ export interface CopilotPackage extends Entity, Parsable {
      * The ownerId property
      */
     ownerId?: string | null;
+    /**
+     * The owners property
+     */
+    owners?: PackageAccessEntity[] | null;
     /**
      * The platform property
      */
@@ -17507,6 +17571,26 @@ export function createAuthenticationFromDiscriminatorValue(parseNode: ParseNode 
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {AuthenticationInfo}
+ */
+// @ts-ignore
+export function createAuthenticationInfoFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    if(!parseNode) throw new Error("parseNode cannot be undefined");
+    const mappingValueNode = parseNode?.getChildNode("@odata.type");
+    if (mappingValueNode) {
+        const mappingValue = mappingValueNode.getStringValue();
+        if (mappingValue) {
+            switch (mappingValue) {
+                case "#microsoft.graph.clientCredentialAuthenticationInfo":
+                    return deserializeIntoClientCredentialAuthenticationInfo;
+            }
+        }
+    }
+    return deserializeIntoAuthenticationInfo;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {AuthenticationMethodCollectionResponse}
  */
 // @ts-ignore
@@ -19698,6 +19782,15 @@ export function createClientCertificateAuthenticationFromDiscriminatorValue(pars
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ClientCredentialAuthenticationInfo}
+ */
+// @ts-ignore
+export function createClientCredentialAuthenticationInfoFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoClientCredentialAuthenticationInfo;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
  * @returns {CloudAppSecuritySessionControl}
  */
 // @ts-ignore
@@ -20794,6 +20887,8 @@ export function createConnectionInfoFromDiscriminatorValue(parseNode: ParseNode 
         const mappingValue = mappingValueNode.getStringValue();
         if (mappingValue) {
             switch (mappingValue) {
+                case "#microsoft.graph.externalSapAcConnectionInfo":
+                    return deserializeIntoExternalSapAcConnectionInfo;
                 case "#microsoft.graph.externalTokenBasedSapIagConnectionInfo":
                     return deserializeIntoExternalTokenBasedSapIagConnectionInfo;
             }
@@ -26220,16 +26315,48 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoIdentityContainer;
                 case "#microsoft.graph.identityCustomUserFlowAttribute":
                     return deserializeIntoIdentityCustomUserFlowAttribute;
+                case "#microsoft.graph.identityGovernance.accessPackageAssignmentRequiredRule":
+                    return deserializeIntoAccessPackageAssignmentRequiredRule;
+                case "#microsoft.graph.identityGovernance.agentIdentityLifecycle":
+                    return deserializeIntoAgentIdentityLifecycle;
+                case "#microsoft.graph.identityGovernance.agentIdentityLifecyclePolicy":
+                    return deserializeIntoAgentIdentityLifecyclePolicy;
+                case "#microsoft.graph.identityGovernance.attestationComplianceIssue":
+                    return deserializeIntoAttestationComplianceIssue;
+                case "#microsoft.graph.identityGovernance.complianceIssue":
+                    return deserializeIntoComplianceIssue;
                 case "#microsoft.graph.identityGovernance.customTaskExtension":
                     return deserializeIntoCustomTaskExtension;
+                case "#microsoft.graph.identityGovernance.guestLifecyclePolicy":
+                    return deserializeIntoGuestLifecyclePolicy;
+                case "#microsoft.graph.identityGovernance.identityLifecycle":
+                    return deserializeIntoIdentityLifecycle;
+                case "#microsoft.graph.identityGovernance.inactivityRule":
+                    return deserializeIntoInactivityRule;
                 case "#microsoft.graph.identityGovernance.insights":
                     return deserializeIntoInsights;
+                case "#microsoft.graph.identityGovernance.invitationRedemptionRule":
+                    return deserializeIntoInvitationRedemptionRule;
                 case "#microsoft.graph.identityGovernance.lifecycleManagementSettings":
                     return deserializeIntoLifecycleManagementSettings;
+                case "#microsoft.graph.identityGovernance.lifecyclePolicy":
+                    return deserializeIntoLifecyclePolicy;
+                case "#microsoft.graph.identityGovernance.lifecyclePolicyPriorityConfiguration":
+                    return deserializeIntoLifecyclePolicyPriorityConfiguration;
+                case "#microsoft.graph.identityGovernance.lifecyclePolicyReport":
+                    return deserializeIntoLifecyclePolicyReport;
+                case "#microsoft.graph.identityGovernance.lifecyclePolicyRule":
+                    return deserializeIntoLifecyclePolicyRule;
+                case "#microsoft.graph.identityGovernance.lifecyclePolicySubjectReport":
+                    return deserializeIntoLifecyclePolicySubjectReport;
                 case "#microsoft.graph.identityGovernance.lifecycleWorkflowsContainer":
                     return deserializeIntoLifecycleWorkflowsContainer;
+                case "#microsoft.graph.identityGovernance.periodicAttestationRule":
+                    return deserializeIntoPeriodicAttestationRule;
                 case "#microsoft.graph.identityGovernance.run":
                     return deserializeIntoRun;
+                case "#microsoft.graph.identityGovernance.sponsorPresenceRule":
+                    return deserializeIntoSponsorPresenceRule;
                 case "#microsoft.graph.identityGovernance.subjectProcessingResult":
                     return deserializeIntoSubjectProcessingResult;
                 case "#microsoft.graph.identityGovernance.task":
@@ -26240,6 +26367,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoTaskProcessingResult;
                 case "#microsoft.graph.identityGovernance.taskReport":
                     return deserializeIntoTaskReport;
+                case "#microsoft.graph.identityGovernance.userIdentityLifecycle":
+                    return deserializeIntoUserIdentityLifecycle;
                 case "#microsoft.graph.identityGovernance.userProcessingResult":
                     return deserializeIntoUserProcessingResult;
                 case "#microsoft.graph.identityGovernance.workflowTemplate":
@@ -26802,6 +26931,10 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoProvisioningObjectSummary;
                 case "#microsoft.graph.publicKeyInfrastructureRoot":
                     return deserializeIntoPublicKeyInfrastructureRoot;
+                case "#microsoft.graph.pullPrintPrinter":
+                    return deserializeIntoPullPrintPrinter;
+                case "#microsoft.graph.pullPrintPrinterCreateOperation":
+                    return deserializeIntoPullPrintPrinterCreateOperation;
                 case "#microsoft.graph.qrCode":
                     return deserializeIntoQrCode;
                 case "#microsoft.graph.qrCodePinAuthenticationMethod":
@@ -28188,6 +28321,15 @@ export function createExternalOriginResourceConnectorCollectionResponseFromDiscr
 // @ts-ignore
 export function createExternalOriginResourceConnectorFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoExternalOriginResourceConnector;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {ExternalSapAcConnectionInfo}
+ */
+// @ts-ignore
+export function createExternalSapAcConnectionInfoFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoExternalSapAcConnectionInfo;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -35952,6 +36094,8 @@ export function createPrinterBaseFromDiscriminatorValue(parseNode: ParseNode | u
                     return deserializeIntoPrinter;
                 case "#microsoft.graph.printerShare":
                     return deserializeIntoPrinterShare;
+                case "#microsoft.graph.pullPrintPrinter":
+                    return deserializeIntoPullPrintPrinter;
             }
         }
     }
@@ -36019,6 +36163,15 @@ export function createPrinterFromDiscriminatorValue(parseNode: ParseNode | undef
 // @ts-ignore
 export function createPrinterLocationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoPrinterLocation;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {PrinterProvidedReleaseSupport}
+ */
+// @ts-ignore
+export function createPrinterProvidedReleaseSupportFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoPrinterProvidedReleaseSupport;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -36134,6 +36287,8 @@ export function createPrintOperationFromDiscriminatorValue(parseNode: ParseNode 
             switch (mappingValue) {
                 case "#microsoft.graph.printerCreateOperation":
                     return deserializeIntoPrinterCreateOperation;
+                case "#microsoft.graph.pullPrintPrinterCreateOperation":
+                    return deserializeIntoPullPrintPrinterCreateOperation;
             }
         }
     }
@@ -37039,6 +37194,33 @@ export function createPublicInnerErrorFromDiscriminatorValue(parseNode: ParseNod
 // @ts-ignore
 export function createPublicKeyInfrastructureRootFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoPublicKeyInfrastructureRoot;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {PullPrintPrinterCollectionResponse}
+ */
+// @ts-ignore
+export function createPullPrintPrinterCollectionResponseFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoPullPrintPrinterCollectionResponse;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {PullPrintPrinterCreateOperation}
+ */
+// @ts-ignore
+export function createPullPrintPrinterCreateOperationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoPullPrintPrinterCreateOperation;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {PullPrintPrinter}
+ */
+// @ts-ignore
+export function createPullPrintPrinterFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoPullPrintPrinter;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -40559,10 +40741,20 @@ export function createSubjectSetFromDiscriminatorValue(parseNode: ParseNode | un
                     return deserializeIntoExternalSponsors;
                 case "#microsoft.graph.groupMembers":
                     return deserializeIntoGroupMembers;
+                case "#microsoft.graph.identityGovernance.allExcludingAgentBuilderPlatformsSubjectSet":
+                    return deserializeIntoAllExcludingAgentBuilderPlatformsSubjectSet;
+                case "#microsoft.graph.identityGovernance.allExcludingGroupsSubjectSet":
+                    return deserializeIntoAllExcludingGroupsSubjectSet;
+                case "#microsoft.graph.identityGovernance.allExcludingSpecificObjectsSubjectSet":
+                    return deserializeIntoAllExcludingSpecificObjectsSubjectSet;
                 case "#microsoft.graph.identityGovernance.groupBasedSubjectSet":
                     return deserializeIntoGroupBasedSubjectSet;
                 case "#microsoft.graph.identityGovernance.ruleBasedSubjectSet":
                     return deserializeIntoRuleBasedSubjectSet;
+                case "#microsoft.graph.identityGovernance.selectedAgentBuilderPlatformsSubjectSet":
+                    return deserializeIntoSelectedAgentBuilderPlatformsSubjectSet;
+                case "#microsoft.graph.identityGovernance.selectedObjectsSubjectSet":
+                    return deserializeIntoSelectedObjectsSubjectSet;
                 case "#microsoft.graph.internalSponsors":
                     return deserializeIntoInternalSponsors;
                 case "#microsoft.graph.requestorManager":
@@ -47650,6 +47842,10 @@ export interface DeletedChatCollectionResponse extends BaseCollectionPaginationC
 }
 export interface DeletedItemContainer extends Entity, Parsable {
     /**
+     * A collection of soft-deleted lifecycle policies.
+     */
+    lifecyclePolicies?: LifecyclePolicy[] | null;
+    /**
      * Deleted workflows that end up in the deletedItemsContainer.
      */
     workflows?: Workflow[] | null;
@@ -49425,6 +49621,10 @@ export function deserializeIntoAgentIdentity(agentIdentity: Partial<AgentIdentit
         ...deserializeIntoServicePrincipal(agentIdentity),
         "agentIdentityBlueprintId": n => { agentIdentity.agentIdentityBlueprintId = n.getStringValue(); },
         "createdDateTime": n => { agentIdentity.createdDateTime = n.getDateValue(); },
+        "lifecyclePolicyComplianceState": n => { agentIdentity.lifecyclePolicyComplianceState = n.getEnumValue<LifecyclePolicyComplianceState>(LifecyclePolicyComplianceStateObject); },
+        "lifecyclePolicyComplianceStateLastModifiedDateTime": n => { agentIdentity.lifecyclePolicyComplianceStateLastModifiedDateTime = n.getDateValue(); },
+        "lifecyclePolicyComplianceStateReason": n => { agentIdentity.lifecyclePolicyComplianceStateReason = n.getStringValue(); },
+        "lifecyclePolicyNonComplianceDisablementDateTime": n => { agentIdentity.lifecyclePolicyNonComplianceDisablementDateTime = n.getDateValue(); },
         "managerApplications": n => { agentIdentity.managerApplications = n.getCollectionOfPrimitiveValues<Guid>("string"); },
         "sponsors": n => { agentIdentity.sponsors = n.getCollectionOfObjectValues<DirectoryObject>(createDirectoryObjectFromDiscriminatorValue); },
     }
@@ -49451,6 +49651,10 @@ export function deserializeIntoAgentIdentityBlueprint(agentIdentityBlueprint: Pa
 export function deserializeIntoAgentIdentityBlueprintPrincipal(agentIdentityBlueprintPrincipal: Partial<AgentIdentityBlueprintPrincipal> | undefined = {}) : Record<string, (node: ParseNode) => void> {
     return {
         ...deserializeIntoServicePrincipal(agentIdentityBlueprintPrincipal),
+        "lifecyclePolicyComplianceState": n => { agentIdentityBlueprintPrincipal.lifecyclePolicyComplianceState = n.getEnumValue<LifecyclePolicyComplianceState>(LifecyclePolicyComplianceStateObject); },
+        "lifecyclePolicyComplianceStateLastModifiedDateTime": n => { agentIdentityBlueprintPrincipal.lifecyclePolicyComplianceStateLastModifiedDateTime = n.getDateValue(); },
+        "lifecyclePolicyComplianceStateReason": n => { agentIdentityBlueprintPrincipal.lifecyclePolicyComplianceStateReason = n.getStringValue(); },
+        "lifecyclePolicyNonComplianceDisablementDateTime": n => { agentIdentityBlueprintPrincipal.lifecyclePolicyNonComplianceDisablementDateTime = n.getDateValue(); },
         "managerApplications": n => { agentIdentityBlueprintPrincipal.managerApplications = n.getCollectionOfPrimitiveValues<Guid>("string"); },
         "sponsors": n => { agentIdentityBlueprintPrincipal.sponsors = n.getCollectionOfObjectValues<DirectoryObject>(createDirectoryObjectFromDiscriminatorValue); },
     }
@@ -52572,6 +52776,18 @@ export function deserializeIntoAuthenticationFlowsPolicy(authenticationFlowsPoli
 }
 /**
  * The deserialization information for the current model
+ * @param AuthenticationInfo The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoAuthenticationInfo(authenticationInfo: Partial<AuthenticationInfo> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "backingStoreEnabled": n => { authenticationInfo.backingStoreEnabled = true; },
+        "@odata.type": n => { authenticationInfo.odataType = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param AuthenticationMethod The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -52580,6 +52796,7 @@ export function deserializeIntoAuthenticationMethod(authenticationMethod: Partia
     return {
         ...deserializeIntoEntity(authenticationMethod),
         "createdDateTime": n => { authenticationMethod.createdDateTime = n.getDateValue(); },
+        "lastUsedDateTime": n => { authenticationMethod.lastUsedDateTime = n.getDateValue(); },
     }
 }
 /**
@@ -55652,6 +55869,20 @@ export function deserializeIntoClientCertificateAuthentication(clientCertificate
 }
 /**
  * The deserialization information for the current model
+ * @param ClientCredentialAuthenticationInfo The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoClientCredentialAuthenticationInfo(clientCredentialAuthenticationInfo: Partial<ClientCredentialAuthenticationInfo> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoAuthenticationInfo(clientCredentialAuthenticationInfo),
+        "accessTokenUrl": n => { clientCredentialAuthenticationInfo.accessTokenUrl = n.getStringValue(); },
+        "clientId": n => { clientCredentialAuthenticationInfo.clientId = n.getStringValue(); },
+        "secretName": n => { clientCredentialAuthenticationInfo.secretName = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param CloudAppSecuritySessionControl The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -57881,6 +58112,7 @@ export function deserializeIntoCopilotPackage(copilotPackage: Partial<CopilotPac
         "manifestId": n => { copilotPackage.manifestId = n.getStringValue(); },
         "manifestVersion": n => { copilotPackage.manifestVersion = n.getStringValue(); },
         "ownerId": n => { copilotPackage.ownerId = n.getStringValue(); },
+        "owners": n => { copilotPackage.owners = n.getCollectionOfObjectValues<PackageAccessEntity>(createPackageAccessEntityFromDiscriminatorValue); },
         "platform": n => { copilotPackage.platform = n.getStringValue(); },
         "publisher": n => { copilotPackage.publisher = n.getStringValue(); },
         "requestStatus": n => { copilotPackage.requestStatus = n.getEnumValue<CopilotPackageRequestStatus>(CopilotPackageRequestStatusObject); },
@@ -59435,6 +59667,7 @@ export function deserializeIntoDeletedChatCollectionResponse(deletedChatCollecti
 export function deserializeIntoDeletedItemContainer(deletedItemContainer: Partial<DeletedItemContainer> | undefined = {}) : Record<string, (node: ParseNode) => void> {
     return {
         ...deserializeIntoEntity(deletedItemContainer),
+        "lifecyclePolicies": n => { deletedItemContainer.lifecyclePolicies = n.getCollectionOfObjectValues<LifecyclePolicy>(createLifecyclePolicyFromDiscriminatorValue); },
         "workflows": n => { deletedItemContainer.workflows = n.getCollectionOfObjectValues<Workflow>(createWorkflowFromDiscriminatorValue); },
     }
 }
@@ -64310,6 +64543,23 @@ export function deserializeIntoExternalOriginResourceConnectorCollectionResponse
 }
 /**
  * The deserialization information for the current model
+ * @param ExternalSapAcConnectionInfo The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoExternalSapAcConnectionInfo(externalSapAcConnectionInfo: Partial<ExternalSapAcConnectionInfo> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoConnectionInfo(externalSapAcConnectionInfo),
+        "authenticationInfo": n => { externalSapAcConnectionInfo.authenticationInfo = n.getObjectValue<AuthenticationInfo>(createAuthenticationInfoFromDiscriminatorValue); },
+        "keyVaultName": n => { externalSapAcConnectionInfo.keyVaultName = n.getStringValue(); },
+        "resourceGroup": n => { externalSapAcConnectionInfo.resourceGroup = n.getStringValue(); },
+        "subscriptionId": n => { externalSapAcConnectionInfo.subscriptionId = n.getStringValue(); },
+        "systemId": n => { externalSapAcConnectionInfo.systemId = n.getStringValue(); },
+        "userIdentifier": n => { externalSapAcConnectionInfo.userIdentifier = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param ExternalSponsors The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -65381,6 +65631,7 @@ export function deserializeIntoGranularRestoreArtifactBase(granularRestoreArtifa
         ...deserializeIntoEntity(granularRestoreArtifactBase),
         "browseSessionId": n => { granularRestoreArtifactBase.browseSessionId = n.getStringValue(); },
         "completionDateTime": n => { granularRestoreArtifactBase.completionDateTime = n.getDateValue(); },
+        "destinationType": n => { granularRestoreArtifactBase.destinationType = n.getEnumValue<DestinationType>(DestinationTypeObject); },
         "error": n => { granularRestoreArtifactBase.errorEscaped = n.getObjectValue<PublicError>(createPublicErrorFromDiscriminatorValue); },
         "restoredItemKey": n => { granularRestoreArtifactBase.restoredItemKey = n.getStringValue(); },
         "restoredItemPath": n => { granularRestoreArtifactBase.restoredItemPath = n.getStringValue(); },
@@ -75078,6 +75329,7 @@ export function deserializeIntoPrint(print: Partial<Print> | undefined = {}) : R
         "@odata.type": n => { print.odataType = n.getStringValue(); },
         "operations": n => { print.operations = n.getCollectionOfObjectValues<PrintOperation>(createPrintOperationFromDiscriminatorValue); },
         "printers": n => { print.printers = n.getCollectionOfObjectValues<Printer>(createPrinterFromDiscriminatorValue); },
+        "pullPrintPrinters": n => { print.pullPrintPrinters = n.getCollectionOfObjectValues<PullPrintPrinter>(createPullPrintPrinterFromDiscriminatorValue); },
         "services": n => { print.services = n.getCollectionOfObjectValues<PrintService>(createPrintServiceFromDiscriminatorValue); },
         "settings": n => { print.settings = n.getObjectValue<PrintSettings>(createPrintSettingsFromDiscriminatorValue); },
         "shares": n => { print.shares = n.getCollectionOfObjectValues<PrinterShare>(createPrinterShareFromDiscriminatorValue); },
@@ -75183,6 +75435,8 @@ export function deserializeIntoPrinter(printer: Partial<Printer> | undefined = {
         "hasPhysicalDevice": n => { printer.hasPhysicalDevice = n.getBooleanValue(); },
         "isShared": n => { printer.isShared = n.getBooleanValue(); },
         "lastSeenDateTime": n => { printer.lastSeenDateTime = n.getDateValue(); },
+        "printerProvidedReleaseSupport": n => { printer.printerProvidedReleaseSupport = n.getObjectValue<PrinterProvidedReleaseSupport>(createPrinterProvidedReleaseSupportFromDiscriminatorValue); },
+        "pullPrintPrinters": n => { printer.pullPrintPrinters = n.getCollectionOfObjectValues<PullPrintPrinter>(createPullPrintPrinterFromDiscriminatorValue); },
         "registeredDateTime": n => { printer.registeredDateTime = n.getDateValue(); },
         "shares": n => { printer.shares = n.getCollectionOfObjectValues<PrinterShare>(createPrinterShareFromDiscriminatorValue); },
         "taskTriggers": n => { printer.taskTriggers = n.getCollectionOfObjectValues<PrintTaskTrigger>(createPrintTaskTriggerFromDiscriminatorValue); },
@@ -75343,6 +75597,20 @@ export function deserializeIntoPrinterLocation(printerLocation: Partial<PrinterL
 }
 /**
  * The deserialization information for the current model
+ * @param PrinterProvidedReleaseSupport The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoPrinterProvidedReleaseSupport(printerProvidedReleaseSupport: Partial<PrinterProvidedReleaseSupport> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "backingStoreEnabled": n => { printerProvidedReleaseSupport.backingStoreEnabled = true; },
+        "isPullPrintEnabled": n => { printerProvidedReleaseSupport.isPullPrintEnabled = n.getBooleanValue(); },
+        "jobReleaseMethods": n => { printerProvidedReleaseSupport.jobReleaseMethods = n.getCollectionOfEnumValues<PrintJobReleaseMethods>(PrintJobReleaseMethodsObject); },
+        "@odata.type": n => { printerProvidedReleaseSupport.odataType = n.getStringValue(); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param PrinterShare The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -75354,7 +75622,9 @@ export function deserializeIntoPrinterShare(printerShare: Partial<PrinterShare> 
         "allowedGroups": n => { printerShare.allowedGroups = n.getCollectionOfObjectValues<Group>(createGroupFromDiscriminatorValue); },
         "allowedUsers": n => { printerShare.allowedUsers = n.getCollectionOfObjectValues<User>(createUserFromDiscriminatorValue); },
         "createdDateTime": n => { printerShare.createdDateTime = n.getDateValue(); },
+        "holdJobsForSecureRelease": n => { printerShare.holdJobsForSecureRelease = n.getBooleanValue(); },
         "printer": n => { printerShare.printer = n.getObjectValue<Printer>(createPrinterFromDiscriminatorValue); },
+        "pullPrintPrinter": n => { printerShare.pullPrintPrinter = n.getObjectValue<PullPrintPrinter>(createPullPrintPrinterFromDiscriminatorValue); },
         "viewPoint": n => { printerShare.viewPoint = n.getObjectValue<PrinterShareViewpoint>(createPrinterShareViewpointFromDiscriminatorValue); },
     }
 }
@@ -75416,6 +75686,7 @@ export function deserializeIntoPrintJob(printJob: Partial<PrintJob> | undefined 
         "isFetchable": n => { printJob.isFetchable = n.getBooleanValue(); },
         "redirectedFrom": n => { printJob.redirectedFrom = n.getStringValue(); },
         "redirectedTo": n => { printJob.redirectedTo = n.getStringValue(); },
+        "releasedDateTime": n => { printJob.releasedDateTime = n.getDateValue(); },
         "status": n => { printJob.status = n.getObjectValue<PrintJobStatus>(createPrintJobStatusFromDiscriminatorValue); },
         "tasks": n => { printJob.tasks = n.getCollectionOfObjectValues<PrintTask>(createPrintTaskFromDiscriminatorValue); },
     }
@@ -76764,6 +77035,45 @@ export function deserializeIntoPublicKeyInfrastructureRoot(publicKeyInfrastructu
     return {
         ...deserializeIntoEntity(publicKeyInfrastructureRoot),
         "certificateBasedAuthConfigurations": n => { publicKeyInfrastructureRoot.certificateBasedAuthConfigurations = n.getCollectionOfObjectValues<CertificateBasedAuthPki>(createCertificateBasedAuthPkiFromDiscriminatorValue); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param PullPrintPrinter The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoPullPrintPrinter(pullPrintPrinter: Partial<PullPrintPrinter> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoPrinterBase(pullPrintPrinter),
+        "includeAllPrinters": n => { pullPrintPrinter.includeAllPrinters = n.getBooleanValue(); },
+        "printers": n => { pullPrintPrinter.printers = n.getCollectionOfObjectValues<Printer>(createPrinterFromDiscriminatorValue); },
+        "registeredDateTime": n => { pullPrintPrinter.registeredDateTime = n.getDateValue(); },
+        "shares": n => { pullPrintPrinter.shares = n.getCollectionOfObjectValues<PrinterShare>(createPrinterShareFromDiscriminatorValue); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param PullPrintPrinterCollectionResponse The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoPullPrintPrinterCollectionResponse(pullPrintPrinterCollectionResponse: Partial<PullPrintPrinterCollectionResponse> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoBaseCollectionPaginationCountResponse(pullPrintPrinterCollectionResponse),
+        "value": n => { pullPrintPrinterCollectionResponse.value = n.getCollectionOfObjectValues<PullPrintPrinter>(createPullPrintPrinterFromDiscriminatorValue); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param PullPrintPrinterCreateOperation The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoPullPrintPrinterCreateOperation(pullPrintPrinterCreateOperation: Partial<PullPrintPrinterCreateOperation> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoPrintOperation(pullPrintPrinterCreateOperation),
+        "pullPrintPrinter": n => { pullPrintPrinterCreateOperation.pullPrintPrinter = n.getObjectValue<PullPrintPrinter>(createPullPrintPrinterFromDiscriminatorValue); },
     }
 }
 /**
@@ -79721,6 +80031,7 @@ export function deserializeIntoServicePrincipal(servicePrincipal: Partial<Servic
         "info": n => { servicePrincipal.info = n.getObjectValue<InformationalUrl>(createInformationalUrlFromDiscriminatorValue); },
         "isDisabled": n => { servicePrincipal.isDisabled = n.getBooleanValue(); },
         "keyCredentials": n => { servicePrincipal.keyCredentials = n.getCollectionOfObjectValues<KeyCredential>(createKeyCredentialFromDiscriminatorValue); },
+        "lifecycle": n => { servicePrincipal.lifecycle = n.getObjectValue<IdentityLifecycle>(createIdentityLifecycleFromDiscriminatorValue); },
         "loginUrl": n => { servicePrincipal.loginUrl = n.getStringValue(); },
         "logoutUrl": n => { servicePrincipal.logoutUrl = n.getStringValue(); },
         "memberOf": n => { servicePrincipal.memberOf = n.getCollectionOfObjectValues<DirectoryObject>(createDirectoryObjectFromDiscriminatorValue); },
@@ -85507,6 +85818,7 @@ export function deserializeIntoUser(user: Partial<User> | undefined = {}) : Reco
         "legalAgeGroupClassification": n => { user.legalAgeGroupClassification = n.getStringValue(); },
         "licenseAssignmentStates": n => { user.licenseAssignmentStates = n.getCollectionOfObjectValues<LicenseAssignmentState>(createLicenseAssignmentStateFromDiscriminatorValue); },
         "licenseDetails": n => { user.licenseDetails = n.getCollectionOfObjectValues<LicenseDetails>(createLicenseDetailsFromDiscriminatorValue); },
+        "lifecycle": n => { user.lifecycle = n.getObjectValue<UserIdentityLifecycle>(createUserIdentityLifecycleFromDiscriminatorValue); },
         "mail": n => { user.mail = n.getStringValue(); },
         "mailboxSettings": n => { user.mailboxSettings = n.getObjectValue<MailboxSettings>(createMailboxSettingsFromDiscriminatorValue); },
         "mailFolders": n => { user.mailFolders = n.getCollectionOfObjectValues<MailFolder>(createMailFolderFromDiscriminatorValue); },
@@ -97728,6 +98040,32 @@ export interface ExternalOriginResourceConnectorCollectionResponse extends BaseC
      */
     value?: ExternalOriginResourceConnector[] | null;
 }
+export interface ExternalSapAcConnectionInfo extends ConnectionInfo, Parsable {
+    /**
+     * The authenticationInfo property
+     */
+    authenticationInfo?: AuthenticationInfo | null;
+    /**
+     * The name of the Azure Key Vault that stores the credentials used for authentication. Nullable.
+     */
+    keyVaultName?: string | null;
+    /**
+     * The Azure resource group that contains the Key Vault. Nullable.
+     */
+    resourceGroup?: string | null;
+    /**
+     * The Azure subscription ID that contains the Key Vault. Nullable.
+     */
+    subscriptionId?: string | null;
+    /**
+     * The identifier of the target SAP AC system. Nullable.
+     */
+    systemId?: string | null;
+    /**
+     * The user identifier used to connect to the SAP AC system. Nullable.
+     */
+    userIdentifier?: string | null;
+}
 export interface ExternalSponsors extends Parsable, SubjectSet {
 }
 export interface ExternalTokenBasedSapIagConnectionInfo extends ConnectionInfo, Parsable {
@@ -98959,6 +99297,10 @@ export interface GranularRestoreArtifactBase extends Entity, Parsable {
      * Date time when the artifact's restoration completes.
      */
     completionDateTime?: Date | null;
+    /**
+     * The restoration destination. The possible values are: new, inPlace, unknownFutureValue. Nullable. Use inPlace to restore to the original location.
+     */
+    destinationType?: DestinationType | null;
     /**
      * Contains error details if the restoration fails or completes with an error.
      */
@@ -102710,6 +103052,7 @@ export interface LicenseUnitsDetail extends AdditionalDataHolder, BackedModel, P
      */
     warning?: number | null;
 }
+export type LifecyclePolicyComplianceState = (typeof LifecyclePolicyComplianceStateObject)[keyof typeof LifecyclePolicyComplianceStateObject];
 export interface LinkedResource extends Entity, Parsable {
     /**
      * The app name of the source that sends the linkedResource.
@@ -111910,6 +112253,10 @@ export interface Print extends AdditionalDataHolder, BackedModel, Parsable {
      */
     printers?: Printer[] | null;
     /**
+     * The list of pull print printers registered in the tenant.
+     */
+    pullPrintPrinters?: PullPrintPrinter[] | null;
+    /**
      * The list of available Universal Print service endpoints.
      */
     services?: PrintService[] | null;
@@ -112045,6 +112392,14 @@ export interface Printer extends Parsable, PrinterBase {
      * The most recent dateTimeOffset when a printer interacted with Universal Print. Read-only.
      */
     lastSeenDateTime?: Date | null;
+    /**
+     * The printerProvidedReleaseSupport property
+     */
+    printerProvidedReleaseSupport?: PrinterProvidedReleaseSupport | null;
+    /**
+     * The pull print printers that this printer is a member of.
+     */
+    pullPrintPrinters?: PullPrintPrinter[] | null;
     /**
      * The DateTimeOffset when the printer was registered. Read-only.
      */
@@ -112395,6 +112750,24 @@ export interface PrinterLocation extends AdditionalDataHolder, BackedModel, Pars
 }
 export type PrinterProcessingState = (typeof PrinterProcessingStateObject)[keyof typeof PrinterProcessingStateObject];
 export type PrinterProcessingStateDetail = (typeof PrinterProcessingStateDetailObject)[keyof typeof PrinterProcessingStateDetailObject];
+export interface PrinterProvidedReleaseSupport extends AdditionalDataHolder, BackedModel, Parsable {
+    /**
+     * Stores model information.
+     */
+    backingStoreEnabled?: boolean | null;
+    /**
+     * Indicates whether the physical printer supports pull printing using printer-provided job release methods.
+     */
+    isPullPrintEnabled?: boolean | null;
+    /**
+     * The jobReleaseMethods property
+     */
+    jobReleaseMethods?: PrintJobReleaseMethods[] | null;
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+}
 export interface PrinterShare extends Parsable, PrinterBase {
     /**
      * If true, all users and groups will be granted access to this printer share. This supersedes the allow lists defined by the allowedUsers and allowedGroups navigation properties.
@@ -112413,9 +112786,17 @@ export interface PrinterShare extends Parsable, PrinterBase {
      */
     createdDateTime?: Date | null;
     /**
-     * The printer that this printer share is related to.
+     * Indicates whether print jobs that are sent to this printer share are held in the cloud until a user releases them at the printer.
+     */
+    holdJobsForSecureRelease?: boolean | null;
+    /**
+     * The printer associated with this printer share.
      */
     printer?: Printer | null;
+    /**
+     * The pull print printer that is associated with this printer share.
+     */
+    pullPrintPrinter?: PullPrintPrinter | null;
     /**
      * Additional data for a printer share as viewed by the signed-in user.
      */
@@ -112467,7 +112848,7 @@ export type PrintEvent = (typeof PrintEventObject)[keyof typeof PrintEventObject
 export type PrintFinishing = (typeof PrintFinishingObject)[keyof typeof PrintFinishingObject];
 export interface PrintJob extends Entity, Parsable {
     /**
-     * The dateTimeOffset when the job was acknowledged. Read-only.
+     * The date and time when the job was acknowledged. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.
      */
     acknowledgedDateTime?: Date | null;
     /**
@@ -112479,7 +112860,7 @@ export interface PrintJob extends Entity, Parsable {
      */
     createdBy?: UserIdentity | null;
     /**
-     * The DateTimeOffset when the job was created. Read-only.
+     * The date and time when the job was created. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.
      */
     createdDateTime?: Date | null;
     /**
@@ -112502,6 +112883,10 @@ export interface PrintJob extends Entity, Parsable {
      * Contains the destination job URL, if the job has been redirected to another printer.
      */
     redirectedTo?: string | null;
+    /**
+     * The date and time when the print job was released for printing. This property can be absent for jobs that aren't released. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.
+     */
+    releasedDateTime?: Date | null;
     /**
      * The status property
      */
@@ -112604,6 +112989,7 @@ export interface PrintJobConfiguration extends AdditionalDataHolder, BackedModel
     scaling?: PrintScaling | null;
 }
 export type PrintJobProcessingState = (typeof PrintJobProcessingStateObject)[keyof typeof PrintJobProcessingStateObject];
+export type PrintJobReleaseMethods = (typeof PrintJobReleaseMethodsObject)[keyof typeof PrintJobReleaseMethodsObject];
 export type PrintJobStateDetail = (typeof PrintJobStateDetailObject)[keyof typeof PrintJobStateDetailObject];
 export interface PrintJobStatus extends AdditionalDataHolder, BackedModel, Parsable {
     /**
@@ -114223,6 +114609,36 @@ export interface PublicKeyInfrastructureRoot extends Entity, Parsable {
      */
     certificateBasedAuthConfigurations?: CertificateBasedAuthPki[] | null;
 }
+export interface PullPrintPrinter extends Parsable, PrinterBase {
+    /**
+     * Indicates whether every printer in the tenant is automatically a member of this pull print printer. When true, the printers collection doesn't need to be managed explicitly.
+     */
+    includeAllPrinters?: boolean | null;
+    /**
+     * The member printers at which print jobs sent to this pull print printer can be released. Use Add printer and Remove printer to manage explicit membership.
+     */
+    printers?: Printer[] | null;
+    /**
+     * The date and time when the pull print printer was registered. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.
+     */
+    registeredDateTime?: Date | null;
+    /**
+     * The printer shares that are associated with this pull print printer.
+     */
+    shares?: PrinterShare[] | null;
+}
+export interface PullPrintPrinterCollectionResponse extends BaseCollectionPaginationCountResponse, Parsable {
+    /**
+     * The value property
+     */
+    value?: PullPrintPrinter[] | null;
+}
+export interface PullPrintPrinterCreateOperation extends Parsable, PrintOperation {
+    /**
+     * The pull print printer that this operation creates.
+     */
+    pullPrintPrinter?: PullPrintPrinter | null;
+}
 export interface QrCode extends Entity, Parsable {
     /**
      * The date and time when the QR code was created. Read-only.
@@ -115391,6 +115807,7 @@ export interface Report extends AdditionalDataHolder, BackedModel, Parsable {
      */
     odataType?: string | null;
 }
+export type ReportAction = (typeof ReportActionObject)[keyof typeof ReportActionObject];
 export interface ReportRoot extends AdditionalDataHolder, BackedModel, Parsable {
     /**
      * Container for navigation properties for Microsoft Entra authentication methods resources.
@@ -119910,6 +120327,10 @@ export function serializeAgentIdentity(writer: SerializationWriter, agentIdentit
     serializeServicePrincipal(writer, agentIdentity, isSerializingDerivedType)
     writer.writeStringValue("agentIdentityBlueprintId", agentIdentity.agentIdentityBlueprintId);
     writer.writeDateValue("createdDateTime", agentIdentity.createdDateTime);
+    writer.writeEnumValue<LifecyclePolicyComplianceState>("lifecyclePolicyComplianceState", agentIdentity.lifecyclePolicyComplianceState);
+    writer.writeDateValue("lifecyclePolicyComplianceStateLastModifiedDateTime", agentIdentity.lifecyclePolicyComplianceStateLastModifiedDateTime);
+    writer.writeStringValue("lifecyclePolicyComplianceStateReason", agentIdentity.lifecyclePolicyComplianceStateReason);
+    writer.writeDateValue("lifecyclePolicyNonComplianceDisablementDateTime", agentIdentity.lifecyclePolicyNonComplianceDisablementDateTime);
     writer.writeCollectionOfObjectValues<DirectoryObject>("sponsors", agentIdentity.sponsors, serializeDirectoryObject);
 }
 /**
@@ -119935,6 +120356,10 @@ export function serializeAgentIdentityBlueprint(writer: SerializationWriter, age
 export function serializeAgentIdentityBlueprintPrincipal(writer: SerializationWriter, agentIdentityBlueprintPrincipal: Partial<AgentIdentityBlueprintPrincipal> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
     if (!agentIdentityBlueprintPrincipal || isSerializingDerivedType) { return; }
     serializeServicePrincipal(writer, agentIdentityBlueprintPrincipal, isSerializingDerivedType)
+    writer.writeEnumValue<LifecyclePolicyComplianceState>("lifecyclePolicyComplianceState", agentIdentityBlueprintPrincipal.lifecyclePolicyComplianceState);
+    writer.writeDateValue("lifecyclePolicyComplianceStateLastModifiedDateTime", agentIdentityBlueprintPrincipal.lifecyclePolicyComplianceStateLastModifiedDateTime);
+    writer.writeStringValue("lifecyclePolicyComplianceStateReason", agentIdentityBlueprintPrincipal.lifecyclePolicyComplianceStateReason);
+    writer.writeDateValue("lifecyclePolicyNonComplianceDisablementDateTime", agentIdentityBlueprintPrincipal.lifecyclePolicyNonComplianceDisablementDateTime);
     writer.writeCollectionOfObjectValues<DirectoryObject>("sponsors", agentIdentityBlueprintPrincipal.sponsors, serializeDirectoryObject);
 }
 /**
@@ -123175,6 +123600,23 @@ export function serializeAuthenticationFlowsPolicy(writer: SerializationWriter, 
 }
 /**
  * Serializes information the current object
+ * @param AuthenticationInfo The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeAuthenticationInfo(writer: SerializationWriter, authenticationInfo: Partial<AuthenticationInfo> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!authenticationInfo || isSerializingDerivedType) { return; }
+    writer.writeStringValue("@odata.type", authenticationInfo.odataType);
+    writer.writeAdditionalData(authenticationInfo.additionalData);
+    switch (authenticationInfo.odataType) {
+        case "#microsoft.graph.clientCredentialAuthenticationInfo":
+            serializeClientCredentialAuthenticationInfo(writer, authenticationInfo, true);
+        break;
+    }
+}
+/**
+ * Serializes information the current object
  * @param AuthenticationMethod The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -123184,6 +123626,7 @@ export function serializeAuthenticationMethod(writer: SerializationWriter, authe
     if (!authenticationMethod || isSerializingDerivedType) { return; }
     serializeEntity(writer, authenticationMethod, isSerializingDerivedType)
     writer.writeDateValue("createdDateTime", authenticationMethod.createdDateTime);
+    writer.writeDateValue("lastUsedDateTime", authenticationMethod.lastUsedDateTime);
     switch (authenticationMethod.odataType) {
         case "#microsoft.graph.emailAuthenticationMethod":
             serializeEmailAuthenticationMethod(writer, authenticationMethod, true);
@@ -126543,6 +126986,20 @@ export function serializeClientCertificateAuthentication(writer: SerializationWr
 }
 /**
  * Serializes information the current object
+ * @param ClientCredentialAuthenticationInfo The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeClientCredentialAuthenticationInfo(writer: SerializationWriter, clientCredentialAuthenticationInfo: Partial<ClientCredentialAuthenticationInfo> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!clientCredentialAuthenticationInfo || isSerializingDerivedType) { return; }
+    serializeAuthenticationInfo(writer, clientCredentialAuthenticationInfo, isSerializingDerivedType)
+    writer.writeStringValue("accessTokenUrl", clientCredentialAuthenticationInfo.accessTokenUrl);
+    writer.writeStringValue("clientId", clientCredentialAuthenticationInfo.clientId);
+    writer.writeStringValue("secretName", clientCredentialAuthenticationInfo.secretName);
+}
+/**
+ * Serializes information the current object
  * @param CloudAppSecuritySessionControl The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -128306,6 +128763,9 @@ export function serializeConnectionInfo(writer: SerializationWriter, connectionI
     writer.writeStringValue("url", connectionInfo.url);
     writer.writeAdditionalData(connectionInfo.additionalData);
     switch (connectionInfo.odataType) {
+        case "#microsoft.graph.externalSapAcConnectionInfo":
+            serializeExternalSapAcConnectionInfo(writer, connectionInfo, true);
+        break;
         case "#microsoft.graph.externalTokenBasedSapIagConnectionInfo":
             serializeExternalTokenBasedSapIagConnectionInfo(writer, connectionInfo, true);
         break;
@@ -128872,6 +129332,7 @@ export function serializeCopilotPackage(writer: SerializationWriter, copilotPack
     writer.writeStringValue("manifestId", copilotPackage.manifestId);
     writer.writeStringValue("manifestVersion", copilotPackage.manifestVersion);
     writer.writeStringValue("ownerId", copilotPackage.ownerId);
+    writer.writeCollectionOfObjectValues<PackageAccessEntity>("owners", copilotPackage.owners, serializePackageAccessEntity);
     writer.writeStringValue("platform", copilotPackage.platform);
     writer.writeStringValue("publisher", copilotPackage.publisher);
     writer.writeEnumValue<CopilotPackageRequestStatus>("requestStatus", copilotPackage.requestStatus);
@@ -130553,6 +131014,7 @@ export function serializeDeletedChatCollectionResponse(writer: SerializationWrit
 export function serializeDeletedItemContainer(writer: SerializationWriter, deletedItemContainer: Partial<DeletedItemContainer> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
     if (!deletedItemContainer || isSerializingDerivedType) { return; }
     serializeEntity(writer, deletedItemContainer, isSerializingDerivedType)
+    writer.writeCollectionOfObjectValues<LifecyclePolicy>("lifecyclePolicies", deletedItemContainer.lifecyclePolicies, serializeLifecyclePolicy);
     writer.writeCollectionOfObjectValues<Workflow>("workflows", deletedItemContainer.workflows, serializeWorkflow);
 }
 /**
@@ -136597,20 +137059,68 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         case "#microsoft.graph.identityCustomUserFlowAttribute":
             serializeIdentityCustomUserFlowAttribute(writer, entity, true);
         break;
+        case "#microsoft.graph.identityGovernance.accessPackageAssignmentRequiredRule":
+            serializeAccessPackageAssignmentRequiredRule(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.agentIdentityLifecycle":
+            serializeAgentIdentityLifecycle(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.agentIdentityLifecyclePolicy":
+            serializeAgentIdentityLifecyclePolicy(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.attestationComplianceIssue":
+            serializeAttestationComplianceIssue(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.complianceIssue":
+            serializeComplianceIssue(writer, entity, true);
+        break;
         case "#microsoft.graph.identityGovernance.customTaskExtension":
             serializeCustomTaskExtension(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.guestLifecyclePolicy":
+            serializeGuestLifecyclePolicy(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.identityLifecycle":
+            serializeIdentityLifecycle(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.inactivityRule":
+            serializeInactivityRule(writer, entity, true);
         break;
         case "#microsoft.graph.identityGovernance.insights":
             serializeInsights(writer, entity, true);
         break;
+        case "#microsoft.graph.identityGovernance.invitationRedemptionRule":
+            serializeInvitationRedemptionRule(writer, entity, true);
+        break;
         case "#microsoft.graph.identityGovernance.lifecycleManagementSettings":
             serializeLifecycleManagementSettings(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.lifecyclePolicy":
+            serializeLifecyclePolicy(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.lifecyclePolicyPriorityConfiguration":
+            serializeLifecyclePolicyPriorityConfiguration(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.lifecyclePolicyReport":
+            serializeLifecyclePolicyReport(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.lifecyclePolicyRule":
+            serializeLifecyclePolicyRule(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.lifecyclePolicySubjectReport":
+            serializeLifecyclePolicySubjectReport(writer, entity, true);
         break;
         case "#microsoft.graph.identityGovernance.lifecycleWorkflowsContainer":
             serializeLifecycleWorkflowsContainer(writer, entity, true);
         break;
+        case "#microsoft.graph.identityGovernance.periodicAttestationRule":
+            serializePeriodicAttestationRule(writer, entity, true);
+        break;
         case "#microsoft.graph.identityGovernance.run":
             serializeRun(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.sponsorPresenceRule":
+            serializeSponsorPresenceRule(writer, entity, true);
         break;
         case "#microsoft.graph.identityGovernance.subjectProcessingResult":
             serializeSubjectProcessingResult(writer, entity, true);
@@ -136626,6 +137136,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         break;
         case "#microsoft.graph.identityGovernance.taskReport":
             serializeTaskReport(writer, entity, true);
+        break;
+        case "#microsoft.graph.identityGovernance.userIdentityLifecycle":
+            serializeUserIdentityLifecycle(writer, entity, true);
         break;
         case "#microsoft.graph.identityGovernance.userProcessingResult":
             serializeUserProcessingResult(writer, entity, true);
@@ -137469,6 +137982,12 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         break;
         case "#microsoft.graph.publicKeyInfrastructureRoot":
             serializePublicKeyInfrastructureRoot(writer, entity, true);
+        break;
+        case "#microsoft.graph.pullPrintPrinter":
+            serializePullPrintPrinter(writer, entity, true);
+        break;
+        case "#microsoft.graph.pullPrintPrinterCreateOperation":
+            serializePullPrintPrinterCreateOperation(writer, entity, true);
         break;
         case "#microsoft.graph.qrCode":
             serializeQrCode(writer, entity, true);
@@ -139564,6 +140083,23 @@ export function serializeExternalOriginResourceConnectorCollectionResponse(write
 }
 /**
  * Serializes information the current object
+ * @param ExternalSapAcConnectionInfo The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeExternalSapAcConnectionInfo(writer: SerializationWriter, externalSapAcConnectionInfo: Partial<ExternalSapAcConnectionInfo> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!externalSapAcConnectionInfo || isSerializingDerivedType) { return; }
+    serializeConnectionInfo(writer, externalSapAcConnectionInfo, isSerializingDerivedType)
+    writer.writeObjectValue<AuthenticationInfo>("authenticationInfo", externalSapAcConnectionInfo.authenticationInfo, serializeAuthenticationInfo);
+    writer.writeStringValue("keyVaultName", externalSapAcConnectionInfo.keyVaultName);
+    writer.writeStringValue("resourceGroup", externalSapAcConnectionInfo.resourceGroup);
+    writer.writeStringValue("subscriptionId", externalSapAcConnectionInfo.subscriptionId);
+    writer.writeStringValue("systemId", externalSapAcConnectionInfo.systemId);
+    writer.writeStringValue("userIdentifier", externalSapAcConnectionInfo.userIdentifier);
+}
+/**
+ * Serializes information the current object
  * @param ExternalSponsors The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -140665,6 +141201,7 @@ export function serializeGranularRestoreArtifactBase(writer: SerializationWriter
     serializeEntity(writer, granularRestoreArtifactBase, isSerializingDerivedType)
     writer.writeStringValue("browseSessionId", granularRestoreArtifactBase.browseSessionId);
     writer.writeDateValue("completionDateTime", granularRestoreArtifactBase.completionDateTime);
+    writer.writeEnumValue<DestinationType>("destinationType", granularRestoreArtifactBase.destinationType);
     writer.writeObjectValue<PublicError>("error", granularRestoreArtifactBase.errorEscaped, serializePublicError);
     writer.writeStringValue("restoredItemKey", granularRestoreArtifactBase.restoredItemKey);
     writer.writeStringValue("restoredItemPath", granularRestoreArtifactBase.restoredItemPath);
@@ -151211,6 +151748,7 @@ export function serializePrint(writer: SerializationWriter, print: Partial<Print
     writer.writeStringValue("@odata.type", print.odataType);
     writer.writeCollectionOfObjectValues<PrintOperation>("operations", print.operations, serializePrintOperation);
     writer.writeCollectionOfObjectValues<Printer>("printers", print.printers, serializePrinter);
+    writer.writeCollectionOfObjectValues<PullPrintPrinter>("pullPrintPrinters", print.pullPrintPrinters, serializePullPrintPrinter);
     writer.writeCollectionOfObjectValues<PrintService>("services", print.services, serializePrintService);
     writer.writeObjectValue<PrintSettings>("settings", print.settings, serializePrintSettings);
     writer.writeCollectionOfObjectValues<PrinterShare>("shares", print.shares, serializePrinterShare);
@@ -151317,6 +151855,8 @@ export function serializePrinter(writer: SerializationWriter, printer: Partial<P
     writer.writeBooleanValue("hasPhysicalDevice", printer.hasPhysicalDevice);
     writer.writeBooleanValue("isShared", printer.isShared);
     writer.writeDateValue("lastSeenDateTime", printer.lastSeenDateTime);
+    writer.writeObjectValue<PrinterProvidedReleaseSupport>("printerProvidedReleaseSupport", printer.printerProvidedReleaseSupport, serializePrinterProvidedReleaseSupport);
+    writer.writeCollectionOfObjectValues<PullPrintPrinter>("pullPrintPrinters", printer.pullPrintPrinters, serializePullPrintPrinter);
     writer.writeDateValue("registeredDateTime", printer.registeredDateTime);
     writer.writeCollectionOfObjectValues<PrinterShare>("shares", printer.shares, serializePrinterShare);
     writer.writeCollectionOfObjectValues<PrintTaskTrigger>("taskTriggers", printer.taskTriggers, serializePrintTaskTrigger);
@@ -151346,6 +151886,9 @@ export function serializePrinterBase(writer: SerializationWriter, printerBase: P
         break;
         case "#microsoft.graph.printerShare":
             serializePrinterShare(writer, printerBase, true);
+        break;
+        case "#microsoft.graph.pullPrintPrinter":
+            serializePullPrintPrinter(writer, printerBase, true);
         break;
     }
 }
@@ -151494,6 +152037,20 @@ export function serializePrinterLocation(writer: SerializationWriter, printerLoc
 /**
  * Serializes information the current object
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param PrinterProvidedReleaseSupport The instance to serialize from.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializePrinterProvidedReleaseSupport(writer: SerializationWriter, printerProvidedReleaseSupport: Partial<PrinterProvidedReleaseSupport> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!printerProvidedReleaseSupport || isSerializingDerivedType) { return; }
+    writer.writeBooleanValue("isPullPrintEnabled", printerProvidedReleaseSupport.isPullPrintEnabled);
+    writer.writeEnumValue<PrintJobReleaseMethods[]>("jobReleaseMethods", printerProvidedReleaseSupport.jobReleaseMethods);
+    writer.writeStringValue("@odata.type", printerProvidedReleaseSupport.odataType);
+    writer.writeAdditionalData(printerProvidedReleaseSupport.additionalData);
+}
+/**
+ * Serializes information the current object
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param PrinterShare The instance to serialize from.
  * @param writer Serialization writer to use to serialize this model
  */
@@ -151505,7 +152062,9 @@ export function serializePrinterShare(writer: SerializationWriter, printerShare:
     writer.writeCollectionOfObjectValues<Group>("allowedGroups", printerShare.allowedGroups, serializeGroup);
     writer.writeCollectionOfObjectValues<User>("allowedUsers", printerShare.allowedUsers, serializeUser);
     writer.writeDateValue("createdDateTime", printerShare.createdDateTime);
+    writer.writeBooleanValue("holdJobsForSecureRelease", printerShare.holdJobsForSecureRelease);
     writer.writeObjectValue<Printer>("printer", printerShare.printer, serializePrinter);
+    writer.writeObjectValue<PullPrintPrinter>("pullPrintPrinter", printerShare.pullPrintPrinter, serializePullPrintPrinter);
     writer.writeObjectValue<PrinterShareViewpoint>("viewPoint", printerShare.viewPoint, serializePrinterShareViewpoint);
 }
 /**
@@ -151568,6 +152127,7 @@ export function serializePrintJob(writer: SerializationWriter, printJob: Partial
     writer.writeBooleanValue("isFetchable", printJob.isFetchable);
     writer.writeStringValue("redirectedFrom", printJob.redirectedFrom);
     writer.writeStringValue("redirectedTo", printJob.redirectedTo);
+    writer.writeDateValue("releasedDateTime", printJob.releasedDateTime);
     writer.writeObjectValue<PrintJobStatus>("status", printJob.status, serializePrintJobStatus);
     writer.writeCollectionOfObjectValues<PrintTask>("tasks", printJob.tasks, serializePrintTask);
 }
@@ -151663,6 +152223,9 @@ export function serializePrintOperation(writer: SerializationWriter, printOperat
     switch (printOperation.odataType) {
         case "#microsoft.graph.printerCreateOperation":
             serializePrinterCreateOperation(writer, printOperation, true);
+        break;
+        case "#microsoft.graph.pullPrintPrinterCreateOperation":
+            serializePullPrintPrinterCreateOperation(writer, printOperation, true);
         break;
     }
 }
@@ -153011,6 +153574,45 @@ export function serializePublicKeyInfrastructureRoot(writer: SerializationWriter
     if (!publicKeyInfrastructureRoot || isSerializingDerivedType) { return; }
     serializeEntity(writer, publicKeyInfrastructureRoot, isSerializingDerivedType)
     writer.writeCollectionOfObjectValues<CertificateBasedAuthPki>("certificateBasedAuthConfigurations", publicKeyInfrastructureRoot.certificateBasedAuthConfigurations, serializeCertificateBasedAuthPki);
+}
+/**
+ * Serializes information the current object
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param PullPrintPrinter The instance to serialize from.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializePullPrintPrinter(writer: SerializationWriter, pullPrintPrinter: Partial<PullPrintPrinter> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!pullPrintPrinter || isSerializingDerivedType) { return; }
+    serializePrinterBase(writer, pullPrintPrinter, isSerializingDerivedType)
+    writer.writeBooleanValue("includeAllPrinters", pullPrintPrinter.includeAllPrinters);
+    writer.writeCollectionOfObjectValues<Printer>("printers", pullPrintPrinter.printers, serializePrinter);
+    writer.writeDateValue("registeredDateTime", pullPrintPrinter.registeredDateTime);
+    writer.writeCollectionOfObjectValues<PrinterShare>("shares", pullPrintPrinter.shares, serializePrinterShare);
+}
+/**
+ * Serializes information the current object
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param PullPrintPrinterCollectionResponse The instance to serialize from.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializePullPrintPrinterCollectionResponse(writer: SerializationWriter, pullPrintPrinterCollectionResponse: Partial<PullPrintPrinterCollectionResponse> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!pullPrintPrinterCollectionResponse || isSerializingDerivedType) { return; }
+    serializeBaseCollectionPaginationCountResponse(writer, pullPrintPrinterCollectionResponse, isSerializingDerivedType)
+    writer.writeCollectionOfObjectValues<PullPrintPrinter>("value", pullPrintPrinterCollectionResponse.value, serializePullPrintPrinter);
+}
+/**
+ * Serializes information the current object
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param PullPrintPrinterCreateOperation The instance to serialize from.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializePullPrintPrinterCreateOperation(writer: SerializationWriter, pullPrintPrinterCreateOperation: Partial<PullPrintPrinterCreateOperation> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!pullPrintPrinterCreateOperation || isSerializingDerivedType) { return; }
+    serializePrintOperation(writer, pullPrintPrinterCreateOperation, isSerializingDerivedType)
+    writer.writeObjectValue<PullPrintPrinter>("pullPrintPrinter", pullPrintPrinterCreateOperation.pullPrintPrinter, serializePullPrintPrinter);
 }
 /**
  * Serializes information the current object
@@ -156102,6 +156704,7 @@ export function serializeServicePrincipal(writer: SerializationWriter, servicePr
     writer.writeObjectValue<InformationalUrl>("info", servicePrincipal.info, serializeInformationalUrl);
     writer.writeBooleanValue("isDisabled", servicePrincipal.isDisabled);
     writer.writeCollectionOfObjectValues<KeyCredential>("keyCredentials", servicePrincipal.keyCredentials, serializeKeyCredential);
+    writer.writeObjectValue<IdentityLifecycle>("lifecycle", servicePrincipal.lifecycle, serializeIdentityLifecycle);
     writer.writeStringValue("loginUrl", servicePrincipal.loginUrl);
     writer.writeStringValue("logoutUrl", servicePrincipal.logoutUrl);
     writer.writeCollectionOfObjectValues<DirectoryObject>("memberOf", servicePrincipal.memberOf, serializeDirectoryObject);
@@ -158556,11 +159159,26 @@ export function serializeSubjectSet(writer: SerializationWriter, subjectSet: Par
         case "#microsoft.graph.groupMembers":
             serializeGroupMembers(writer, subjectSet, true);
         break;
+        case "#microsoft.graph.identityGovernance.allExcludingAgentBuilderPlatformsSubjectSet":
+            serializeAllExcludingAgentBuilderPlatformsSubjectSet(writer, subjectSet, true);
+        break;
+        case "#microsoft.graph.identityGovernance.allExcludingGroupsSubjectSet":
+            serializeAllExcludingGroupsSubjectSet(writer, subjectSet, true);
+        break;
+        case "#microsoft.graph.identityGovernance.allExcludingSpecificObjectsSubjectSet":
+            serializeAllExcludingSpecificObjectsSubjectSet(writer, subjectSet, true);
+        break;
         case "#microsoft.graph.identityGovernance.groupBasedSubjectSet":
             serializeGroupBasedSubjectSet(writer, subjectSet, true);
         break;
         case "#microsoft.graph.identityGovernance.ruleBasedSubjectSet":
             serializeRuleBasedSubjectSet(writer, subjectSet, true);
+        break;
+        case "#microsoft.graph.identityGovernance.selectedAgentBuilderPlatformsSubjectSet":
+            serializeSelectedAgentBuilderPlatformsSubjectSet(writer, subjectSet, true);
+        break;
+        case "#microsoft.graph.identityGovernance.selectedObjectsSubjectSet":
+            serializeSelectedObjectsSubjectSet(writer, subjectSet, true);
         break;
         case "#microsoft.graph.internalSponsors":
             serializeInternalSponsors(writer, subjectSet, true);
@@ -162164,6 +162782,7 @@ export function serializeUser(writer: SerializationWriter, user: Partial<User> |
     writer.writeStringValue("legalAgeGroupClassification", user.legalAgeGroupClassification);
     writer.writeCollectionOfObjectValues<LicenseAssignmentState>("licenseAssignmentStates", user.licenseAssignmentStates, serializeLicenseAssignmentState);
     writer.writeCollectionOfObjectValues<LicenseDetails>("licenseDetails", user.licenseDetails, serializeLicenseDetails);
+    writer.writeObjectValue<UserIdentityLifecycle>("lifecycle", user.lifecycle, serializeUserIdentityLifecycle);
     writer.writeStringValue("mail", user.mail);
     writer.writeObjectValue<MailboxSettings>("mailboxSettings", user.mailboxSettings, serializeMailboxSettings);
     writer.writeCollectionOfObjectValues<MailFolder>("mailFolders", user.mailFolders, serializeMailFolder);
@@ -168198,6 +168817,10 @@ export interface ServicePrincipal extends DirectoryObject, Parsable {
      * The collection of key credentials associated with the service principal. Not nullable. Supports $filter (eq, not, ge, le).
      */
     keyCredentials?: KeyCredential[] | null;
+    /**
+     * The lifecycle policy state of the service principal. Read-only.
+     */
+    lifecycle?: IdentityLifecycle | null;
     /**
      * Specifies the URL where the service provider redirects the user to Microsoft Entra ID to authenticate. Microsoft Entra ID uses the URL to launch the application from Microsoft 365 or the Microsoft Entra My Apps. When blank, Microsoft Entra ID performs IdP-initiated sign-on for applications configured with SAML-based single sign-on. The user launches the application from Microsoft 365, the Microsoft Entra My Apps, or the Microsoft Entra SSO URL.
      */
@@ -175642,6 +176265,10 @@ export interface User extends DirectoryObject, Parsable {
      * A collection of this user's license details. Read-only.
      */
     licenseDetails?: LicenseDetails[] | null;
+    /**
+     * The user's lifecycle policy state, including compliance and attestation information. Read-only.
+     */
+    lifecycle?: UserIdentityLifecycle | null;
     /**
      * The SMTP address for the user, for example, jeff@contoso.com. Changes to this property update the user's proxyAddresses collection to include the value as an SMTP address. This property can't contain accent characters.  NOTE: We don't recommend updating this property for Azure AD B2C user profiles. Use the otherMails property instead. Returned by default. Supports $filter (eq, ne, not, ge, le, in, startsWith, endsWith, and eq on null values).
      */
@@ -185732,6 +186359,7 @@ export const ConnectionStatusObject = {
 } as const;
 export const ConnectorTypeObject = {
     SapIag: "sapIag",
+    SapAc: "sapAc",
     UnknownFutureValue: "unknownFutureValue",
 } as const;
 export const ContactRelationshipObject = {
@@ -187184,6 +187812,13 @@ export const LevelObject = {
     Beginner: "beginner",
     Intermediate: "intermediate",
     Advanced: "advanced",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
+export const LifecyclePolicyComplianceStateObject = {
+    Compliant: "compliant",
+    Warning: "warning",
+    WarningNotify: "warningNotify",
+    NonCompliant: "nonCompliant",
     UnknownFutureValue: "unknownFutureValue",
 } as const;
 export const LobbyBypassScopeObject = {
@@ -189148,6 +189783,14 @@ export const PrintJobProcessingStateObject = {
     Aborted: "aborted",
     UnknownFutureValue: "unknownFutureValue",
 } as const;
+export const PrintJobReleaseMethodsObject = {
+    None: "none",
+    Unknown: "unknown",
+    Badge: "badge",
+    Biometrics: "biometrics",
+    UsernamePassword: "usernamePassword",
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
 export const PrintJobStateDetailObject = {
     UploadPending: "uploadPending",
     Transforming: "transforming",
@@ -189786,6 +190429,13 @@ export const RemoteAssistanceOnboardingStatusObject = {
     Onboarding: "onboarding",
     /** The status reported when the system has successfully exchanged account information with TeamViewer and can now initiate remote assistance sessions with clients */
     Onboarded: "onboarded",
+} as const;
+export const ReportActionObject = {
+    Unknown: "unknown",
+    Junk: "junk",
+    NotJunk: "notJunk",
+    Phish: "phish",
+    UnknownFutureValue: "unknownFutureValue",
 } as const;
 export const RequestStatusObject = {
     /** Represents a governance request that is pending */

@@ -40,7 +40,11 @@ import { GetMemberObjectsRequestBuilderRequestsMetadata, type GetMemberObjectsRe
 // @ts-ignore
 import { HomeRealmDiscoveryPoliciesRequestBuilderNavigationMetadata, HomeRealmDiscoveryPoliciesRequestBuilderRequestsMetadata, type HomeRealmDiscoveryPoliciesRequestBuilder } from './homeRealmDiscoveryPolicies/index.js';
 // @ts-ignore
+import { LifecycleRequestBuilderNavigationMetadata, LifecycleRequestBuilderRequestsMetadata, type LifecycleRequestBuilder } from './lifecycle/index.js';
+// @ts-ignore
 import { MemberOfRequestBuilderNavigationMetadata, MemberOfRequestBuilderRequestsMetadata, type MemberOfRequestBuilder } from './memberOf/index.js';
+// @ts-ignore
+import { MicrosoftGraphIdentityGovernanceAttestRequestBuilderRequestsMetadata, type MicrosoftGraphIdentityGovernanceAttestRequestBuilder } from './microsoftGraphIdentityGovernanceAttest/index.js';
 // @ts-ignore
 import { Oauth2PermissionGrantsRequestBuilderNavigationMetadata, Oauth2PermissionGrantsRequestBuilderRequestsMetadata, type Oauth2PermissionGrantsRequestBuilder } from './oauth2PermissionGrants/index.js';
 // @ts-ignore
@@ -135,9 +139,17 @@ export interface ServicePrincipalItemRequestBuilder extends BaseRequestBuilder<S
      */
     get homeRealmDiscoveryPolicies(): HomeRealmDiscoveryPoliciesRequestBuilder;
     /**
+     * Provides operations to manage the lifecycle property of the microsoft.graph.servicePrincipal entity.
+     */
+    get lifecycle(): LifecycleRequestBuilder;
+    /**
      * Provides operations to manage the memberOf property of the microsoft.graph.servicePrincipal entity.
      */
     get memberOf(): MemberOfRequestBuilder;
+    /**
+     * Provides operations to call the attest method.
+     */
+    get microsoftGraphIdentityGovernanceAttest(): MicrosoftGraphIdentityGovernanceAttestRequestBuilder;
     /**
      * Provides operations to manage the oauth2PermissionGrants property of the microsoft.graph.servicePrincipal entity.
      */
@@ -321,9 +333,16 @@ export const ServicePrincipalItemRequestBuilderNavigationMetadata: Record<Exclud
         requestsMetadata: HomeRealmDiscoveryPoliciesRequestBuilderRequestsMetadata,
         navigationMetadata: HomeRealmDiscoveryPoliciesRequestBuilderNavigationMetadata,
     },
+    lifecycle: {
+        requestsMetadata: LifecycleRequestBuilderRequestsMetadata,
+        navigationMetadata: LifecycleRequestBuilderNavigationMetadata,
+    },
     memberOf: {
         requestsMetadata: MemberOfRequestBuilderRequestsMetadata,
         navigationMetadata: MemberOfRequestBuilderNavigationMetadata,
+    },
+    microsoftGraphIdentityGovernanceAttest: {
+        requestsMetadata: MicrosoftGraphIdentityGovernanceAttestRequestBuilderRequestsMetadata,
     },
     oauth2PermissionGrants: {
         requestsMetadata: Oauth2PermissionGrantsRequestBuilderRequestsMetadata,
