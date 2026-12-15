@@ -34768,7 +34768,7 @@ export interface SinglePropertySchema extends AdditionalDataHolder, BackedModel,
      */
     backingStoreEnabled?: boolean | null;
     /**
-     * The name of the property.
+     * The column name that appears as a property in a result row.
      */
     name?: string | null;
     /**
@@ -34776,7 +34776,7 @@ export interface SinglePropertySchema extends AdditionalDataHolder, BackedModel,
      */
     odataType?: string | null;
     /**
-     * The type of the property.
+     * The data type of the result column.
      */
     type?: string | null;
 }
