@@ -39,10 +39,11 @@ export interface JobsRequestBuilder extends BaseRequestBuilder<JobsRequestBuilde
      */
      byPrintJobId(printJobId: string) : PrintJobItemRequestBuilder;
     /**
-     * The list of jobs that are queued for printing by the printer/printerShare.
+     * Get a list of the print jobs that are queued for a pullPrintPrinter. Jobs sent to a pull print printer are held until a user releases them at a member printer.
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @returns {Promise<PrintJobCollectionResponse>}
      * @throws {ODataError} error when the service returns a 4XX or 5XX status code
+     * @see {@link https://learn.microsoft.com/graph/api/pullprintprinter-list-jobs?view=graph-rest-1.0|Find more info here}
      */
      get(requestConfiguration?: RequestConfiguration<JobsRequestBuilderGetQueryParameters> | undefined) : Promise<PrintJobCollectionResponse | undefined>;
     /**
@@ -54,7 +55,7 @@ export interface JobsRequestBuilder extends BaseRequestBuilder<JobsRequestBuilde
      */
      post(body: PrintJob, requestConfiguration?: RequestConfiguration<object> | undefined) : Promise<PrintJob | undefined>;
     /**
-     * The list of jobs that are queued for printing by the printer/printerShare.
+     * Get a list of the print jobs that are queued for a pullPrintPrinter. Jobs sent to a pull print printer are held until a user releases them at a member printer.
      * @param requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @returns {RequestInformation}
      */
@@ -68,7 +69,7 @@ export interface JobsRequestBuilder extends BaseRequestBuilder<JobsRequestBuilde
      toPostRequestInformation(body: PrintJob, requestConfiguration?: RequestConfiguration<object> | undefined) : RequestInformation;
 }
 /**
- * The list of jobs that are queued for printing by the printer/printerShare.
+ * Get a list of the print jobs that are queued for a pullPrintPrinter. Jobs sent to a pull print printer are held until a user releases them at a member printer.
  */
 export interface JobsRequestBuilderGetQueryParameters {
     /**

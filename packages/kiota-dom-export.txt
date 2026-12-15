@@ -79777,6 +79777,19 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.invitations.invitedUserSponsor
 github.com/microsoftgraph/msgraph-sdk-typescript/.invitations.invitedUserSponsors.item.directoryObjectItemRequestBuilderRequestsMetadata
 github.com/microsoftgraph/msgraph-sdk-typescript/.invitations.invitedUserSponsors.item.directoryObjectItemRequestBuilderUriTemplate
 github.com/microsoftgraph/msgraph-sdk-typescript/.invitations.invitedUserSponsors.item.DirectoryObjectItemRequestBuilder~~>BaseRequestBuilder<DirectoryObjectItemRequestBuilder>
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.A2aAuthorization::|public|AdditionalData:Record<string, unknown>
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.A2aAuthorization::|public|backingStoreEnabled:boolean
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.A2aAuthorization::|public|odataType:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.A2aAuthorization::|public|referenceId:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.A2aAuthorization::|public|type:A2aAuthorizationType
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.a2aAuthorizationType::0000-none
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.a2aAuthorizationType::0001-oAuthPluginVault
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.a2aAuthorizationType::0002-apiKeyPluginVault
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.a2aAuthorizationType::0003-dynamicClientRegistration
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.a2aAuthorizationType::0004-connectionVault
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.a2aAuthorizationType::0005-unknownFutureValue
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.a2aAuthorizationTypeObject
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.A2aAuthorization~~>AdditionalDataHolder; BackedModel; Parsable
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AadUserConversationMember::|public|email:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AadUserConversationMember::|public|OdataType:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AadUserConversationMember::|public|tenantId:string
@@ -80631,6 +80644,22 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentIdentityBlueprintP
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentIdentityBlueprintPrincipal~~>Parsable; ServicePrincipal
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentIdentityBlueprint~~>Application; Parsable
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentIdentity~~>Parsable; ServicePrincipal
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|a2aAuthorization:A2aAuthorization
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|agentCard:UntypedNode
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|agentIdentityBlueprintId:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|agentIdentityId:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|createdBy:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|description:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|displayName:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|lastPublishedBy:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|managedByAppId:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|OdataType:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|originatingStore:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|ownerIds:string[]
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|sourceAgentId:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|sourceCreatedDateTime:Date
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration::|public|sourceLastModifiedDateTime:Date
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentRegistration~~>Entity; Parsable
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentUser::|public|managerApplications:Guid[]
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentUser::|public|OdataType:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.AgentUser~~>Parsable; User
@@ -84144,6 +84173,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models.channelMembershipType::
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.channelMembershipType::0001-private
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.channelMembershipType::0002-unknownFutureValue
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.channelMembershipType::0003-shared
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.channelMembershipType::0004-unTyped
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.channelMembershipTypeObject
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.ChannelMembersNotificationRecipient::|public|channelId:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.ChannelMembersNotificationRecipient::|public|OdataType:string
@@ -85734,6 +85764,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models.CopilotPackageRequestIn
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.CopilotPackageRequestInfo::|public|backingStoreEnabled:boolean
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.CopilotPackageRequestInfo::|public|identifier:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.CopilotPackageRequestInfo::|public|odataType:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.CopilotPackageRequestInfo::|public|packageVersion:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.CopilotPackageRequestInfo::|public|requestedBy:EmailAddress
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.CopilotPackageRequestInfo::|public|requestedDateTime:Date
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.CopilotPackageRequestInfo~~>AdditionalDataHolder; BackedModel; Parsable
@@ -90008,6 +90039,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models.Group::|public|isManage
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.Group::|public|isSubscribedByMail:boolean
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.Group::|public|licenseProcessingState:LicenseProcessingState
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.Group::|public|mail:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.models.Group::|public|mailboxId:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.Group::|public|mailEnabled:boolean
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.Group::|public|mailNickname:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.Group::|public|memberOf:DirectoryObject[]
@@ -112282,6 +112314,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models.X509CertificateUserBind
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.X509CertificateUserBinding::|public|userProperty:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.X509CertificateUserBinding::|public|x509CertificateField:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.models.X509CertificateUserBinding~~>AdditionalDataHolder; BackedModel; Parsable
+github.com/microsoftgraph/msgraph-sdk-typescript/.models::createA2aAuthorizationFromDiscriminatorValue(parseNode:ParseNode):A2aAuthorization
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAadUserConversationMemberFromDiscriminatorValue(parseNode:ParseNode):AadUserConversationMember
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAadUserConversationMemberResultFromDiscriminatorValue(parseNode:ParseNode):AadUserConversationMemberResult
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAadUserNotificationRecipientFromDiscriminatorValue(parseNode:ParseNode):AadUserNotificationRecipient
@@ -112402,6 +112435,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAdminReportSetti
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAgentIdentityBlueprintFromDiscriminatorValue(parseNode:ParseNode):AgentIdentityBlueprint
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAgentIdentityBlueprintPrincipalFromDiscriminatorValue(parseNode:ParseNode):AgentIdentityBlueprintPrincipal
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAgentIdentityFromDiscriminatorValue(parseNode:ParseNode):AgentIdentity
+github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAgentRegistrationFromDiscriminatorValue(parseNode:ParseNode):AgentRegistration
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAgentUserFromDiscriminatorValue(parseNode:ParseNode):AgentUser
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAggregationOptionFromDiscriminatorValue(parseNode:ParseNode):AggregationOption
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createAgreementAcceptanceCollectionResponseFromDiscriminatorValue(parseNode:ParseNode):AgreementAcceptanceCollectionResponse
@@ -115139,6 +115173,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models::createX509CertificateC
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createX509CertificateIssuerHintsConfigurationFromDiscriminatorValue(parseNode:ParseNode):X509CertificateIssuerHintsConfiguration
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createX509CertificateRuleFromDiscriminatorValue(parseNode:ParseNode):X509CertificateRule
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::createX509CertificateUserBindingFromDiscriminatorValue(parseNode:ParseNode):X509CertificateUserBinding
+github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoA2aAuthorization(A2aAuthorization:A2aAuthorization={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAadUserConversationMember(AadUserConversationMember:AadUserConversationMember={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAadUserConversationMemberResult(AadUserConversationMemberResult:AadUserConversationMemberResult={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAadUserNotificationRecipient(AadUserNotificationRecipient:AadUserNotificationRecipient={}):Record<string, (node: ParseNode) => void>
@@ -115259,6 +115294,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAdminRe
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAgentIdentity(AgentIdentity:AgentIdentity={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAgentIdentityBlueprint(AgentIdentityBlueprint:AgentIdentityBlueprint={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAgentIdentityBlueprintPrincipal(AgentIdentityBlueprintPrincipal:AgentIdentityBlueprintPrincipal={}):Record<string, (node: ParseNode) => void>
+github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAgentRegistration(AgentRegistration:AgentRegistration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAgentUser(AgentUser:AgentUser={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAggregationOption(AggregationOption:AggregationOption={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoAgreement(Agreement:Agreement={}):Record<string, (node: ParseNode) => void>
@@ -117996,6 +118032,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoX509Cer
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoX509CertificateIssuerHintsConfiguration(X509CertificateIssuerHintsConfiguration:X509CertificateIssuerHintsConfiguration={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoX509CertificateRule(X509CertificateRule:X509CertificateRule={}):Record<string, (node: ParseNode) => void>
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::deserializeIntoX509CertificateUserBinding(X509CertificateUserBinding:X509CertificateUserBinding={}):Record<string, (node: ParseNode) => void>
+github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeA2aAuthorization(writer:SerializationWriter; A2aAuthorization:A2aAuthorization={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAadUserConversationMember(writer:SerializationWriter; AadUserConversationMember:AadUserConversationMember={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAadUserConversationMemberResult(writer:SerializationWriter; AadUserConversationMemberResult:AadUserConversationMemberResult={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAadUserNotificationRecipient(writer:SerializationWriter; AadUserNotificationRecipient:AadUserNotificationRecipient={}; isSerializingDerivedType?:boolean=false):void
@@ -118116,6 +118153,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAdminReportSe
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAgentIdentity(writer:SerializationWriter; AgentIdentity:AgentIdentity={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAgentIdentityBlueprint(writer:SerializationWriter; AgentIdentityBlueprint:AgentIdentityBlueprint={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAgentIdentityBlueprintPrincipal(writer:SerializationWriter; AgentIdentityBlueprintPrincipal:AgentIdentityBlueprintPrincipal={}; isSerializingDerivedType?:boolean=false):void
+github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAgentRegistration(writer:SerializationWriter; AgentRegistration:AgentRegistration={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAgentUser(writer:SerializationWriter; AgentUser:AgentUser={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAggregationOption(writer:SerializationWriter; AggregationOption:AggregationOption={}; isSerializingDerivedType?:boolean=false):void
 github.com/microsoftgraph/msgraph-sdk-typescript/.models::serializeAgreement(writer:SerializationWriter; Agreement:Agreement={}; isSerializingDerivedType?:boolean=false):void
@@ -146202,6 +146240,7 @@ github.com/microsoftgraph/msgraph-sdk-typescript/.solutions.backupRestore.browse
 github.com/microsoftgraph/msgraph-sdk-typescript/.solutions.backupRestore.browseSessions.item.browse.BrowsePostRequestBody::|public|browseLocationItemKey:string
 github.com/microsoftgraph/msgraph-sdk-typescript/.solutions.backupRestore.browseSessions.item.browse.BrowsePostRequestBody::|public|browseResourceType:BrowsableResourceType
 github.com/microsoftgraph/msgraph-sdk-typescript/.solutions.backupRestore.browseSessions.item.browse.BrowsePostRequestBody::|public|filter:string
+github.com/microsoftgraph/msgraph-sdk-typescript/.solutions.backupRestore.browseSessions.item.browse.BrowsePostRequestBody::|public|optimizedBrowse:boolean
 github.com/microsoftgraph/msgraph-sdk-typescript/.solutions.backupRestore.browseSessions.item.browse.BrowsePostRequestBody::|public|orderBy:BrowseQueryOrder
 github.com/microsoftgraph/msgraph-sdk-typescript/.solutions.backupRestore.browseSessions.item.browse.BrowsePostRequestBody~~>AdditionalDataHolder; BackedModel; Parsable
 github.com/microsoftgraph/msgraph-sdk-typescript/.solutions.backupRestore.browseSessions.item.browse.BrowsePostResponse::|public|value:BrowseQueryResponseItem[]

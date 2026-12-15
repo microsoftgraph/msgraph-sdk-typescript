@@ -24,6 +24,28 @@ import { createSetFromDiscriminatorValue, createStoreFromDiscriminatorValue, cre
 // @ts-ignore
 import { createUntypedNodeFromDiscriminatorValue, type AdditionalDataHolder, type BackedModel, type BackingStore, type DateOnly, type Duration, type Guid, type Parsable, type ParseNode, type SerializationWriter, type TimeOnly, type UntypedNode } from '@microsoft/kiota-abstractions';
 
+/**
+ * Authentication configuration used to invoke the Agent2Agent server.
+ */
+export interface A2aAuthorization extends AdditionalDataHolder, BackedModel, Parsable {
+    /**
+     * Stores model information.
+     */
+    backingStoreEnabled?: boolean | null;
+    /**
+     * The OdataType property
+     */
+    odataType?: string | null;
+    /**
+     * Reference identifier for the A2A authentication configuration.
+     */
+    referenceId?: string | null;
+    /**
+     * The supported authorization types for invoking the Agent2Agent server.
+     */
+    type?: A2aAuthorizationType | null;
+}
+export type A2aAuthorizationType = (typeof A2aAuthorizationTypeObject)[keyof typeof A2aAuthorizationTypeObject];
 export interface AadUserConversationMember extends ConversationMember, Parsable {
     /**
      * The email address of the user.
@@ -2250,6 +2272,67 @@ export interface AgentIdentityBlueprintPrincipal extends Parsable, ServicePrinci
      * The sponsors for this agent identity blueprint principal. Sponsors are users or service principals who can authorize and manage the lifecycle of agent identity instances.
      */
     sponsors?: DirectoryObject[] | null;
+}
+/**
+ * Entity that represents an agent registration containing metadata, endpointconfiguration, tools, and publishing information.This entity provides developers and administrators with all details needed tomanage agent instances including their instructions, owners, publishing status,and associated tools.
+ */
+export interface AgentRegistration extends Entity, Parsable {
+    /**
+     * Authentication configuration used to invoke the Agent2Agent server.
+     */
+    a2aAuthorization?: A2aAuthorization | null;
+    /**
+     * Flexible Json manifest containing agent card information following public manifestspecifications. Can include displayName, description, iconUrl, version, provider,capabilities, skills, security, and other manifest-defined fields.
+     */
+    agentCard?: UntypedNode | null;
+    /**
+     * Agent identity blueprint identifier.
+     */
+    agentIdentityBlueprintId?: string | null;
+    /**
+     * Entra agent identity identifier.
+     */
+    agentIdentityId?: string | null;
+    /**
+     * The unique identifier of the user or app who created the agent registration.
+     */
+    createdBy?: string | null;
+    /**
+     * The agent description providing an overview of its purpose and capabilities.
+     */
+    description?: string | null;
+    /**
+     * Display name for the agent instance.
+     */
+    displayName?: string | null;
+    /**
+     * The unique identifier of the last person to publish the agent.
+     */
+    lastPublishedBy?: string | null;
+    /**
+     * Application identifier managing this agent.
+     */
+    managedByAppId?: string | null;
+    /**
+     * Name of the store/system where the agent originated.
+     */
+    originatingStore?: string | null;
+    /**
+     * List of owner identifiers  for the agent in case of user registering agent. Either owners or managedby is required
+     */
+    ownerIds?: string[] | null;
+    /**
+     * Original agent identifier from the source system.For Graph create requests, this property is required and must be a non-null,non-empty string containing a non-whitespace character. Legacy reads may return null.On PATCH, omission or null preserves the stored value; an empty string is applied.
+     */
+    sourceAgentId?: string | null;
+    /**
+     * The date and time when the agent instance was created from source.
+     */
+    sourceCreatedDateTime?: Date | null;
+    /**
+     * The date and time when the agent instance was last modified from source.
+     */
+    sourceLastModifiedDateTime?: Date | null;
 }
 export interface AgentUser extends Parsable, User {
     /**
@@ -14134,7 +14217,7 @@ export interface CopilotPackageDetail extends CopilotPackage, Parsable {
      */
     longDescription?: string | null;
     /**
-     * Request metadata returned by an explicit opt-in package detail read. Null when not loaded.
+     * Request metadata snapshot. Select exactly id and requestMetadata on a keyed package GET for metadata only, without Preview or acquisition. Authorization or load failures return an error, not a Preview fallback. Empty requests means metadata loaded with no matching requests. Other reads can return null when metadata is not loaded.
      */
     requestMetadata?: CopilotPackageRequestMetadata | null;
     /**
@@ -14171,13 +14254,17 @@ export interface CopilotPackageRequestInfo extends AdditionalDataHolder, BackedM
      */
     backingStoreEnabled?: boolean | null;
     /**
-     * The business request identifier returned by Governance, or null when unavailable. Not a requester identity, title identifier, correlation identifier, or Graph resource key or address. Uniqueness and lifetime stability are not guaranteed. No existing Graph operation in this proposal consumes this value.
+     * The business request identifier returned by Governance, or null when unavailable. Not a requester identity, title identifier, correlation identifier, or Graph resource key or address. Uniqueness and lifetime stability are not guaranteed. For supported access and hiring requests, the approve action accepts this value as the requestId of the current logical request under the bound title and the required packageVersion; it does not identify an immutable submission.
      */
     identifier?: string | null;
     /**
      * The OdataType property
      */
     odataType?: string | null;
+    /**
+     * The stored package version of this individual request. A nonblank source version is copied verbatim, without trimming or selecting a default. Null when the source version is missing, empty, whitespace-only, or otherwise unavailable. Not the package's current or latest version. A null value cannot be used as the required packageVersion for approve.
+     */
+    packageVersion?: string | null;
     /**
      * The display name and contact address of the first explicitly assigned principal. The address may be a mail address or user principal name. Null only when there are no explicit assignees; a present first assignee may have null name and address. The first principal may be a user, group, or agent; requestedBy does not identify the request creator.
      */
@@ -14308,6 +14395,15 @@ export interface CountryNamedLocation extends NamedLocation, Parsable {
     includeUnknownCountriesAndRegions?: boolean | null;
 }
 export type CourseStatus = (typeof CourseStatusObject)[keyof typeof CourseStatusObject];
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {A2aAuthorization}
+ */
+// @ts-ignore
+export function createA2aAuthorizationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoA2aAuthorization;
+}
 /**
  * Creates a new instance of the appropriate class based on discriminator value
  * @param parseNode The parse node to use to read the discriminator value and create the object
@@ -15602,6 +15698,15 @@ export function createAgentIdentityBlueprintPrincipalFromDiscriminatorValue(pars
 // @ts-ignore
 export function createAgentIdentityFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
     return deserializeIntoAgentIdentity;
+}
+/**
+ * Creates a new instance of the appropriate class based on discriminator value
+ * @param parseNode The parse node to use to read the discriminator value and create the object
+ * @returns {AgentRegistration}
+ */
+// @ts-ignore
+export function createAgentRegistrationFromDiscriminatorValue(parseNode: ParseNode | undefined) : ((instance?: Parsable) => Record<string, (node: ParseNode) => void>) {
+    return deserializeIntoAgentRegistration;
 }
 /**
  * Creates a new instance of the appropriate class based on discriminator value
@@ -25493,6 +25598,8 @@ export function createEntityFromDiscriminatorValue(parseNode: ParseNode | undefi
                     return deserializeIntoAgentIdentityBlueprint;
                 case "#microsoft.graph.agentIdentityBlueprintPrincipal":
                     return deserializeIntoAgentIdentityBlueprintPrincipal;
+                case "#microsoft.graph.agentRegistration":
+                    return deserializeIntoAgentRegistration;
                 case "#microsoft.graph.agentUser":
                     return deserializeIntoAgentUser;
                 case "#microsoft.graph.agreement":
@@ -47883,6 +47990,20 @@ export interface DeltaParticipants extends Entity, Parsable {
 }
 /**
  * The deserialization information for the current model
+ * @param A2aAuthorization The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoA2aAuthorization(a2aAuthorization: Partial<A2aAuthorization> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        "backingStoreEnabled": n => { a2aAuthorization.backingStoreEnabled = true; },
+        "@odata.type": n => { a2aAuthorization.odataType = n.getStringValue(); },
+        "referenceId": n => { a2aAuthorization.referenceId = n.getStringValue(); },
+        "type": n => { a2aAuthorization.type = n.getEnumValue<A2aAuthorizationType>(A2aAuthorizationTypeObject); },
+    }
+}
+/**
+ * The deserialization information for the current model
  * @param AadUserConversationMember The instance to deserialize into.
  * @returns {Record<string, (node: ParseNode) => void>}
  */
@@ -49657,6 +49778,31 @@ export function deserializeIntoAgentIdentityBlueprintPrincipal(agentIdentityBlue
         "lifecyclePolicyNonComplianceDisablementDateTime": n => { agentIdentityBlueprintPrincipal.lifecyclePolicyNonComplianceDisablementDateTime = n.getDateValue(); },
         "managerApplications": n => { agentIdentityBlueprintPrincipal.managerApplications = n.getCollectionOfPrimitiveValues<Guid>("string"); },
         "sponsors": n => { agentIdentityBlueprintPrincipal.sponsors = n.getCollectionOfObjectValues<DirectoryObject>(createDirectoryObjectFromDiscriminatorValue); },
+    }
+}
+/**
+ * The deserialization information for the current model
+ * @param AgentRegistration The instance to deserialize into.
+ * @returns {Record<string, (node: ParseNode) => void>}
+ */
+// @ts-ignore
+export function deserializeIntoAgentRegistration(agentRegistration: Partial<AgentRegistration> | undefined = {}) : Record<string, (node: ParseNode) => void> {
+    return {
+        ...deserializeIntoEntity(agentRegistration),
+        "a2aAuthorization": n => { agentRegistration.a2aAuthorization = n.getObjectValue<A2aAuthorization>(createA2aAuthorizationFromDiscriminatorValue); },
+        "agentCard": n => { agentRegistration.agentCard = n.getObjectValue<UntypedNode>(createUntypedNodeFromDiscriminatorValue); },
+        "agentIdentityBlueprintId": n => { agentRegistration.agentIdentityBlueprintId = n.getStringValue(); },
+        "agentIdentityId": n => { agentRegistration.agentIdentityId = n.getStringValue(); },
+        "createdBy": n => { agentRegistration.createdBy = n.getStringValue(); },
+        "description": n => { agentRegistration.description = n.getStringValue(); },
+        "displayName": n => { agentRegistration.displayName = n.getStringValue(); },
+        "lastPublishedBy": n => { agentRegistration.lastPublishedBy = n.getStringValue(); },
+        "managedByAppId": n => { agentRegistration.managedByAppId = n.getStringValue(); },
+        "originatingStore": n => { agentRegistration.originatingStore = n.getStringValue(); },
+        "ownerIds": n => { agentRegistration.ownerIds = n.getCollectionOfPrimitiveValues<string>("string"); },
+        "sourceAgentId": n => { agentRegistration.sourceAgentId = n.getStringValue(); },
+        "sourceCreatedDateTime": n => { agentRegistration.sourceCreatedDateTime = n.getDateValue(); },
+        "sourceLastModifiedDateTime": n => { agentRegistration.sourceLastModifiedDateTime = n.getDateValue(); },
     }
 }
 /**
@@ -58161,6 +58307,7 @@ export function deserializeIntoCopilotPackageRequestInfo(copilotPackageRequestIn
         "backingStoreEnabled": n => { copilotPackageRequestInfo.backingStoreEnabled = true; },
         "identifier": n => { copilotPackageRequestInfo.identifier = n.getStringValue(); },
         "@odata.type": n => { copilotPackageRequestInfo.odataType = n.getStringValue(); },
+        "packageVersion": n => { copilotPackageRequestInfo.packageVersion = n.getStringValue(); },
         "requestedBy": n => { copilotPackageRequestInfo.requestedBy = n.getObjectValue<EmailAddress>(createEmailAddressFromDiscriminatorValue); },
         "requestedDateTime": n => { copilotPackageRequestInfo.requestedDateTime = n.getDateValue(); },
     }
@@ -65708,6 +65855,7 @@ export function deserializeIntoGroup(group: Partial<Group> | undefined = {}) : R
         "isSubscribedByMail": n => { group.isSubscribedByMail = n.getBooleanValue(); },
         "licenseProcessingState": n => { group.licenseProcessingState = n.getObjectValue<LicenseProcessingState>(createLicenseProcessingStateFromDiscriminatorValue); },
         "mail": n => { group.mail = n.getStringValue(); },
+        "mailboxId": n => { group.mailboxId = n.getStringValue(); },
         "mailEnabled": n => { group.mailEnabled = n.getBooleanValue(); },
         "mailNickname": n => { group.mailNickname = n.getStringValue(); },
         "memberOf": n => { group.memberOf = n.getCollectionOfObjectValues<DirectoryObject>(createDirectoryObjectFromDiscriminatorValue); },
@@ -99480,6 +99628,10 @@ export interface Group extends DirectoryObject, Parsable {
      */
     mail?: string | null;
     /**
+     * The mailboxId property
+     */
+    mailboxId?: string | null;
+    /**
      * Specifies whether the group is mail-enabled. Required. Returned by default. Supports $filter (eq, ne, not).
      */
     mailEnabled?: boolean | null;
@@ -118460,6 +118612,20 @@ export interface SensitivityLabelCollectionResponse extends BaseCollectionPagina
 }
 /**
  * Serializes information the current object
+ * @param A2aAuthorization The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeA2aAuthorization(writer: SerializationWriter, a2aAuthorization: Partial<A2aAuthorization> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!a2aAuthorization || isSerializingDerivedType) { return; }
+    writer.writeStringValue("@odata.type", a2aAuthorization.odataType);
+    writer.writeStringValue("referenceId", a2aAuthorization.referenceId);
+    writer.writeEnumValue<A2aAuthorizationType>("type", a2aAuthorization.type);
+    writer.writeAdditionalData(a2aAuthorization.additionalData);
+}
+/**
+ * Serializes information the current object
  * @param AadUserConversationMember The instance to serialize from.
  * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
  * @param writer Serialization writer to use to serialize this model
@@ -120361,6 +120527,31 @@ export function serializeAgentIdentityBlueprintPrincipal(writer: SerializationWr
     writer.writeStringValue("lifecyclePolicyComplianceStateReason", agentIdentityBlueprintPrincipal.lifecyclePolicyComplianceStateReason);
     writer.writeDateValue("lifecyclePolicyNonComplianceDisablementDateTime", agentIdentityBlueprintPrincipal.lifecyclePolicyNonComplianceDisablementDateTime);
     writer.writeCollectionOfObjectValues<DirectoryObject>("sponsors", agentIdentityBlueprintPrincipal.sponsors, serializeDirectoryObject);
+}
+/**
+ * Serializes information the current object
+ * @param AgentRegistration The instance to serialize from.
+ * @param isSerializingDerivedType A boolean indicating whether the serialization is for a derived type.
+ * @param writer Serialization writer to use to serialize this model
+ */
+// @ts-ignore
+export function serializeAgentRegistration(writer: SerializationWriter, agentRegistration: Partial<AgentRegistration> | undefined | null = {}, isSerializingDerivedType: boolean = false) : void {
+    if (!agentRegistration || isSerializingDerivedType) { return; }
+    serializeEntity(writer, agentRegistration, isSerializingDerivedType)
+    writer.writeObjectValue<A2aAuthorization>("a2aAuthorization", agentRegistration.a2aAuthorization, serializeA2aAuthorization);
+    writer.writeObjectValue("agentCard", agentRegistration.agentCard);
+    writer.writeStringValue("agentIdentityBlueprintId", agentRegistration.agentIdentityBlueprintId);
+    writer.writeStringValue("agentIdentityId", agentRegistration.agentIdentityId);
+    writer.writeStringValue("createdBy", agentRegistration.createdBy);
+    writer.writeStringValue("description", agentRegistration.description);
+    writer.writeStringValue("displayName", agentRegistration.displayName);
+    writer.writeStringValue("lastPublishedBy", agentRegistration.lastPublishedBy);
+    writer.writeStringValue("managedByAppId", agentRegistration.managedByAppId);
+    writer.writeStringValue("originatingStore", agentRegistration.originatingStore);
+    writer.writeCollectionOfPrimitiveValues<string>("ownerIds", agentRegistration.ownerIds);
+    writer.writeStringValue("sourceAgentId", agentRegistration.sourceAgentId);
+    writer.writeDateValue("sourceCreatedDateTime", agentRegistration.sourceCreatedDateTime);
+    writer.writeDateValue("sourceLastModifiedDateTime", agentRegistration.sourceLastModifiedDateTime);
 }
 /**
  * Serializes information the current object
@@ -135826,6 +136017,9 @@ export function serializeEntity(writer: SerializationWriter, entity: Partial<Ent
         case "#microsoft.graph.agentIdentityBlueprintPrincipal":
             serializeAgentIdentityBlueprintPrincipal(writer, entity, true);
         break;
+        case "#microsoft.graph.agentRegistration":
+            serializeAgentRegistration(writer, entity, true);
+        break;
         case "#microsoft.graph.agentUser":
             serializeAgentUser(writer, entity, true);
         break;
@@ -141286,6 +141480,7 @@ export function serializeGroup(writer: SerializationWriter, group: Partial<Group
     writer.writeBooleanValue("isSubscribedByMail", group.isSubscribedByMail);
     writer.writeObjectValue<LicenseProcessingState>("licenseProcessingState", group.licenseProcessingState, serializeLicenseProcessingState);
     writer.writeStringValue("mail", group.mail);
+    writer.writeStringValue("mailboxId", group.mailboxId);
     writer.writeBooleanValue("mailEnabled", group.mailEnabled);
     writer.writeStringValue("mailNickname", group.mailNickname);
     writer.writeCollectionOfObjectValues<DirectoryObject>("memberOf", group.memberOf, serializeDirectoryObject);
@@ -176506,7 +176701,7 @@ export interface User extends DirectoryObject, Parsable {
      */
     solutions?: UserSolutionRoot | null;
     /**
-     * Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, $top, and $skip.
+     * Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports $filter, $count, $select, $expand, and $top.
      */
     sponsorOf?: DirectoryObject[] | null;
     /**
@@ -184887,6 +185082,18 @@ export interface X509CertificateUserBinding extends AdditionalDataHolder, Backed
      */
     x509CertificateField?: string | null;
 }
+/**
+ * The supported authorization types for invoking the Agent2Agent server.
+ */
+export const A2aAuthorizationTypeObject = {
+    None: "none",
+    OAuthPluginVault: "oAuthPluginVault",
+    ApiKeyPluginVault: "apiKeyPluginVault",
+    DynamicClientRegistration: "dynamicClientRegistration",
+    ConnectionVault: "connectionVault",
+    /** A marker value for members added after the release of this API. */
+    UnknownFutureValue: "unknownFutureValue",
+} as const;
 export const AccessEntityTypeObject = {
     User: "user",
     Group: "group",
@@ -185929,6 +186136,7 @@ export const ChannelMembershipTypeObject = {
     Private: "private",
     UnknownFutureValue: "unknownFutureValue",
     Shared: "shared",
+    UnTyped: "unTyped",
 } as const;
 export const ChatMessageActionsObject = {
     ReactionAdded: "reactionAdded",
